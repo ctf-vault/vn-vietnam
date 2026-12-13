@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: hcmus-ctf-2022
+competition_id: hcmus-ctf
+year: 2022
+name: HCMUS-CTF 2022
+status: completed
+verification: corroborated
+dates:
+  start: '2022-05-14'
+  end: '2022-06-05'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: Cuộc thi An toàn thông tin (ATTT) HCMUS-CTF 2022
+  url: https://www.fit.hcmus.edu.vn/vn/Default.aspx?id=14421&tabid=292
+  type: organizer_announcement
+  accessed: '2026-12-13'
+- title: Nhóm sinh viên UIT trở thành nhà vô địch cuộc thi An toàn thông tin HCMUS CTF 2022
+  url: https://tuyensinh.uit.edu.vn/nhom-sinh-vien-uit-tro-thanh-nha-vo-dich-cuoc-thi-toan-thong-tin-hcmus-ctf-2022
+  type: organizer_announcement
+  accessed: '2026-12-13'
+challenge_materials_imported: false
+notes: The final lasted 8 hours and used the Bảng mở rộng award board; UIT teams Sp33d_0f_T1m3 and purf3ct took first and second in that board.

@@ -1,0 +1,35 @@
+schema_version: '1.0'
+id: svattt
+name: Sinh viên với An toàn thông tin
+country: VN
+organizer:
+  name: Vietnam Information Security Association (VNISA)
+  website: https://vnisa.org.vn/
+website: https://ascis.vnisa.org.vn/
+description: Annual national student information security competition organized by the Vietnam Information Security Association (VNISA), expanded to ASEAN students as Sinh viên với An toàn thông tin ASEAN (ASCIS).
+metadata:
+  established_year: 2008
+  recurring: true
+  formats:
+  - jeopardy
+  - attack-defense
+status: inactive
+verification: corroborated
+references:
+- title: Sinh viên với An toàn thông tin ASEAN official site
+  url: https://ascis.vnisa.org.vn/
+  type: official_website
+  accessed: '2026-12-13'
+- title: Thi “Sinh viên với An toàn thông tin 2008”
+  url: https://vietnamnet.vn/thi-sinh-vien-voi-an-toan-thong-tin-2008-i316517.html
+  type: other
+  accessed: '2026-12-13'
+- title: Đại học CNTT TP.HCM dẫn đầu thi Sinh viên với An toàn thông tin ASEAN 2023
+  url: https://vietnamnet.vn/dai-hoc-cntt-tp-hcm-dan-dau-thi-sinh-vien-voi-an-toan-thong-tin-asean-2023-2214458.html
+  type: other
+  accessed: '2026-12-13'
+- title: 83 đội vào thi chung khảo ‘Sinh viên với An toàn thông tin ASEAN 2024’
+  url: https://vietnamnet.vn/83-doi-vao-thi-chung-khao-sinh-vien-voi-an-toan-thong-tin-asean-2024-2329310.html
+  type: other
+  accessed: '2026-12-13'
+notes: The series began in 2008. Editions 2023 (16th) and 2024 (17th) are recorded here. From 2025 the event continued as Cuộc thi Sinh viên An ninh mạng (CSCV), organized by the National Cyber Security Association (NCA); see the linked cscv record. Challenge materials have not been imported.

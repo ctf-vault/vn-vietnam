@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: digital-dragons-ctf-2025
+competition_id: digital-dragons-ctf
+year: 2025
+name: 'Digital Dragons: The Cybersecurity Challenge 2025'
+status: completed
+verification: corroborated
+dates:
+  start: '2025-08-23'
+  end: '2025-09-21'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: 'Digital Dragons: The Cybersecurity Challenge DDC 2025 officially kicks off at VKU'
+  url: https://vku.udn.vn/digital-dragons-the-cybersecurity-challenge-ddc-2025-officially-kicks-off-at-vku
+  type: organizer_announcement
+  accessed: '2026-12-13'
+- title: DDC 2025 – A Convergence of Intelligence, Passion, and Technological Prowess in Cybersecurity
+  url: https://vku.udn.vn/ddc-2025-a-convergence-of-intelligence-passion-and-technological-prowess-in-cybersecurity
+  type: organizer_announcement
+  accessed: '2026-12-13'
+- title: Evvo Labs & VKU Empower the Next Generation of Vietnamese Cybersecurity Talent at Digital Dragons Challenge 2025
+  url: https://evvolabs.vn/evvolabs-vku-empower-the-next-generation-of-vietnamese-cybersecurity-talent-at-digital-dragons-ctf-2025
+  type: other
+  accessed: '2026-12-13'
+challenge_materials_imported: false
+notes: Third edition. The online qualifier ran 23–24 August 2025 with 146 teams and 573 contestants from 28 universities. The final was held at VKU on 20–21 September 2025 with 25 teams and 8 hours of competition. CyberCh1ck (Academy of Cryptography Techniques) won.

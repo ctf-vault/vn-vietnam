@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: hcmus-ctf-2024
+competition_id: hcmus-ctf
+year: 2024
+name: HCMUS-CTF 2024
+status: completed
+verification: corroborated
+dates:
+  start: '2024-11-17'
+  end: '2024-12-01'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: Đăng ký tham gia thi đấu An toàn Thông tin trường ĐH Khoa học tự nhiên - HCMUS-CTF 2024
+  url: https://www.fit.hcmus.edu.vn/tin-tuc/d/dang-ky-tham-gia-thi-dau-an-toan-thong-tin-truong-dh-khoa-hoc-tu-nhien-hcmus-ctf-2024
+  type: organizer_announcement
+  accessed: '2026-12-13'
+challenge_materials_imported: false
+notes: The qualifier was an 8-hour online jeopardy round on 17 November; the final was an 8-hour offline jeopardy round on 1 December. 44 teams registered; sudoers won.

@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: qualification
+competition_id: hcmus-ctf
+edition_year: 2022
+division_id: null
+name: Qualification
+original_name: Vòng loại
+sequence: 1
+type: qualification
+delivery: online
+description: null
+dates:
+  start: '2022-05-14'
+  end: '2022-05-15'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: Cuộc thi An toàn thông tin (ATTT) HCMUS-CTF 2022
+  url: https://www.fit.hcmus.edu.vn/vn/Default.aspx?id=14421&tabid=292
+  type: organizer_announcement
+  accessed: '2026-12-13'
+verification: corroborated
+notes: Online jeopardy qualifier.

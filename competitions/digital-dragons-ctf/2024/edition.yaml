@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: digital-dragons-ctf-2024
+competition_id: digital-dragons-ctf
+year: 2024
+name: 'Digital Dragons: The Cybersecurity Challenge 2024'
+status: completed
+verification: corroborated
+dates:
+  start: '2024-08-10'
+  end: '2024-09-21'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: Khởi động cuộc thi An toàn thông tin toàn quốc DDC 2024 lần thứ 2
+  url: https://vku.udn.vn/vi/khoi-dong-cuoc-thi-an-toan-thong-tin-toan-quoc-ddc-2024-lan-thu-2
+  type: organizer_announcement
+  accessed: '2026-12-13'
+- title: Chung kết cuộc thi tìm kiếm tài năng an toàn thông tin Việt Nam DDC 2024 lần thứ 2
+  url: https://vku.udn.vn/vi/chung-ket-cuoc-thi-tim-kiem-tai-nang-an-toan-thong-tin-viet-nam-ddc-2024-lan-thu-2
+  type: organizer_announcement
+  accessed: '2026-12-13'
+- title: 'The final round of Digital Dragons: The Cybersecurity Challenge DDC 2024'
+  url: https://vku.udn.vn/the-final-round-of-digital-dragons-the-cybersecurity-challenge-ddc-2024/
+  type: organizer_announcement
+  accessed: '2026-12-13'
+challenge_materials_imported: false
+notes: 'Second edition. Four stages: preliminary, quarter-final, semifinal and final. 100 teams and more than 400 contestants entered; 21 teams reached the semifinals and 10 reached the final, both held at VKU on 21 September 2024. BlueCyber_1nt3rn (HCMUT) won. The exact preliminary and quarter-final dates were not published in the cited sources; the official competition window was 10 August–21 September 2024.'

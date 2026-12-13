@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: digital-dragons-ctf-2023
+competition_id: digital-dragons-ctf
+year: 2023
+name: 'Digital Dragons: The Cybersecurity Challenge 2023'
+status: completed
+verification: corroborated
+dates:
+  start: '2023-08-07'
+  end: '2023-09-16'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: Vòng chung kết cuộc thi An toàn thông tin Việt Nam Digital Dragons 2023
+  url: https://vku.udn.vn/vi/vong-chung-ket-cuoc-thi-an-toan-thong-tin-viet-nam-digital-dragons-the-cybersecurity-challenge-2023/
+  type: organizer_announcement
+  accessed: '2026-12-13'
+- title: Kick off the Cybersecurity Challenge DDC 2023
+  url: https://vku.udn.vn/kick-off-the-cybersecurity-challenge-ddc-2023/
+  type: organizer_announcement
+  accessed: '2026-12-13'
+- title: Digital Dragons Challenge - cuộc thi tìm kiếm tài năng an toàn thông tin toàn quốc lần đầu được tổ chức
+  url: https://tapchidongnama.vn/digital-dragons-challenge-cuoc-thi-tim-kiem-tai-nang-an-toan-thong-tin-toan-quoc-lan-dau-duoc-to-chuc/
+  type: other
+  accessed: '2026-12-13'
+challenge_materials_imported: false
+notes: First edition. Three online qualifier rounds were held in August–September 2023; the final took place at VKU on 16 September 2023 and lasted 4 hours. 100 teams and 500 members from more than 25 universities took part; P3 (UIT) won.

@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: preliminary
+competition_id: ptit-ctf
+edition_year: 2026
+division_id: null
+name: Preliminary
+original_name: Vòng loại
+sequence: 1
+type: preliminary
+delivery: online
+description: null
+dates:
+  start: '2026-08-22'
+  end: '2026-08-23'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: PTIT CTF 2026 introduces the practical Attack and Defense format — Vietnam.vn
+  url: https://www.vietnam.vn/en/ptit-ctf-2026-dua-the-thuc-thuc-chien-tan-cong-va-phong-thu-vao-san-choi-cap-truong
+  type: other
+  accessed: '2026-12-13'
+verification: corroborated
+notes: Online preliminary round; 125 teams and nearly 500 students participated.

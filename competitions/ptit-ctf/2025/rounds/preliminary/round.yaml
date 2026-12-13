@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: preliminary
+competition_id: ptit-ctf
+edition_year: 2025
+division_id: null
+name: Preliminary
+original_name: Vòng loại
+sequence: 1
+type: preliminary
+delivery: online
+description: null
+dates:
+  start: '2025-08-23'
+  end: '2025-08-24'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: Nâng kỹ năng thực hành cho sinh viên an toàn thông tin qua cuộc thi PTIT CTF — VietnamNet
+  url: https://vietnamnet.vn/nang-ky-nang-thuc-hanh-cho-sinh-vien-an-toan-thong-tin-qua-cuoc-thi-ptit-ctf-2449212.html
+  type: other
+  accessed: '2026-12-13'
+verification: corroborated
+notes: Online from 08:00 on 23 August to 23:59 on 24 August; 123 teams and nearly 500 students participated.

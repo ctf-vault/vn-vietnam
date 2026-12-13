@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: final
+competition_id: hcmus-ctf
+edition_year: 2021
+division_id: null
+name: Final
+original_name: Vòng chung kết
+sequence: 2
+type: final
+delivery: unknown
+description: null
+dates:
+  start: '2021-06-06'
+  end: '2021-06-06'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: Chiến thắng thuyết phục, đội Not-UIT xuất sắc trở thành nhà Vô địch của HCMUS-CTF 2021
+  url: https://tuyensinh.uit.edu.vn/chien-thang-thuyet-phuc-doi-not-uit-xuat-sac-tro-thanh-nha-vo-dich-cua-hcmus-ctf-2021-quy-tu-68-doi-choi-tu-cac-truong-dai-hoc-dao-tao-hang-dau-cntt
+  type: organizer_announcement
+  accessed: '2026-12-13'
+verification: corroborated
+notes: 8-hour final; 68 teams and 272 contestants from 10 universities; Not-UIT won.

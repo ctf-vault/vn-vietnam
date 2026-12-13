@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: final
+competition_id: hcmus-ctf
+edition_year: 2022
+division_id: null
+name: Final
+original_name: Vòng chung kết
+sequence: 2
+type: final
+delivery: unknown
+description: null
+dates:
+  start: '2022-06-05'
+  end: '2022-06-05'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: Nhóm sinh viên UIT trở thành nhà vô địch cuộc thi An toàn thông tin HCMUS CTF 2022
+  url: https://tuyensinh.uit.edu.vn/nhom-sinh-vien-uit-tro-thanh-nha-vo-dich-cuoc-thi-toan-thong-tin-hcmus-ctf-2022
+  type: organizer_announcement
+  accessed: '2026-12-13'
+verification: corroborated
+notes: 8-hour final; UIT Sp33d_0f_T1m3 won Bảng mở rộng.

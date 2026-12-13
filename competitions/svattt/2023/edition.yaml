@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: svattt-2023
+competition_id: svattt
+year: 2023
+name: Sinh viên với An toàn thông tin ASEAN 2023
+status: completed
+verification: corroborated
+dates:
+  start: '2023-10-07'
+  end: '2023-11-11'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: Đại học CNTT TP.HCM dẫn đầu thi Sinh viên với An toàn thông tin ASEAN 2023
+  url: https://vietnamnet.vn/dai-hoc-cntt-tp-hcm-dan-dau-thi-sinh-vien-voi-an-toan-thong-tin-asean-2023-2214458.html
+  type: other
+  accessed: '2026-12-13'
+- title: Đội Galacticos đạt giải Nhất cuộc thi Sinh viên với An toàn thông tin ASEAN 2023
+  url: https://baoquangtri.vn/khoa-hoc-cong-nghe/202310/doi-galacticos-4869-dat-giai-nhat-cuoc-thi-sinh-vien-voi-an-toan-thong-tin-asean-2023-2213353
+  type: other
+  accessed: '2026-12-13'
+- title: 10 nước ASEAN tham gia cuộc thi Sinh viên với An toàn thông tin ASEAN
+  url: https://congdankhuyenhoc.vn/print/10-nuoc-asean-tham-gia-cuoc-thi-sinh-vien-voi-an-toan-thong-tin-asean-179231023232015867.htm
+  type: other
+  accessed: '2026-12-13'
+challenge_materials_imported: false
+notes: 16th edition. The preliminary round was held online on 7 October 2023 with 233 teams and nearly 1,000 students from 63 institutions. The final round on 28 October 2023 brought together 80 Vietnamese and 35 ASEAN teams. There was no bảng A/B split in 2023; the event awarded separate Jeopardy and Attack-Defense categories, with the Attack-Defense final held on 11 November 2023 among 20 teams.

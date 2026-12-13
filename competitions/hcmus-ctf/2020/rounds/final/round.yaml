@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: final
+competition_id: hcmus-ctf
+edition_year: 2020
+division_id: null
+name: Final
+original_name: Vòng chung kết
+sequence: 3
+type: final
+delivery: unknown
+description: null
+dates:
+  start: '2020-09-26'
+  end: '2020-09-27'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: 'HCMUS-CTF 2020: Phát triển niềm đam mê về An toàn thông tin cho sinh viên'
+  url: https://hcmus.edu.vn/hcmus-ctf-2020-phat-trien-niem-dam-me-ve-an-toan-thong-tin-cho-sinh-vien-truong-dai-hoc-khoa-hoc-tu-nhien-dhqg-hcm/
+  type: organizer_announcement
+  accessed: '2026-12-13'
+verification: corroborated
+notes: 32-hour final; 22 teams and 88 contestants; Capoo won with 4,202 points.

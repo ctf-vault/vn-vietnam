@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: final
+competition_id: isitdtu-ctf
+edition_year: 2022
+division_id: null
+name: Final
+original_name: null
+sequence: 2
+type: final
+delivery: onsite
+description: null
+dates:
+  start: '2022-12-18'
+  end: '2022-12-18'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: ISITDTU CTF 2022 Finals — CTFtime
+  url: https://ctftime.org/event/1829
+  type: third_party_archive
+  accessed: '2026-12-13'
+verification: corroborated
+notes: null

@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: isitdtu-ctf-2018
+competition_id: isitdtu-ctf
+year: 2018
+name: ISITDTU CTF 2018
+status: completed
+verification: corroborated
+dates:
+  start: '2018-07-28'
+  end: '2018-09-09'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: ISITDTU CTF 2018 Quals — CTFtime
+  url: https://ctftime.org/event/642
+  type: third_party_archive
+  accessed: '2026-12-13'
+- title: ISITDTU CTF 2018 Finals — CTFtime
+  url: https://ctftime.org/event/658
+  type: third_party_archive
+  accessed: '2026-12-13'
+challenge_materials_imported: false
+notes: null

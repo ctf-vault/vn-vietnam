@@ -1,0 +1,26 @@
+schema_version: '1.0'
+id: whitehat-contest
+name: WhiteHat Contest
+country: VN
+organizer:
+  name: WhiteHat.vn
+  website: https://whitehat.vn
+website: https://wargame.whitehat.vn/Contests
+description: Vietnamese jeopardy-style CTF series run on the WhiteHat.vn wargame platform and associated with Bkav.
+metadata:
+  established_year: null
+  recurring: true
+  formats:
+  - jeopardy
+status: unknown
+verification: corroborated
+references:
+- title: WhiteHat Contest — CTFtime
+  url: https://ctftime.org/ctf/112
+  type: third_party_archive
+  accessed: '2026-12-13'
+- title: WhiteHat Wargame Contests
+  url: https://wargame.whitehat.vn/Contests
+  type: official_website
+  accessed: '2026-12-13'
+notes: CTFtime documents WhiteHat Contest 10 (2015) through WhiteHat Contest 13 (2017); the 2015 edition is the earliest recorded here, and the contest numbering implies earlier editions that are not documented in the cited sources. CTFtime event pages list BTeam as the organizing team. No edition after 2017 was found at access time.

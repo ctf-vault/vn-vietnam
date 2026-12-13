@@ -1,0 +1,32 @@
+schema_version: '1.0'
+id: hcmus-ctf-2020
+competition_id: hcmus-ctf
+year: 2020
+name: HCMUS-CTF 2020
+status: completed
+verification: corroborated
+dates:
+  start: '2020-06-05'
+  end: '2020-09-27'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: 'HCMUS-CTF 2020: Phát triển niềm đam mê về An toàn thông tin cho sinh viên'
+  url: https://hcmus.edu.vn/hcmus-ctf-2020-phat-trien-niem-dam-me-ve-an-toan-thong-tin-cho-sinh-vien-truong-dai-hoc-khoa-hoc-tu-nhien-dhqg-hcm/
+  type: organizer_announcement
+  accessed: '2026-12-13'
+- title: HCMUS-CTF 2020 - Sân chơi mới cho sinh viên Công nghệ thông tin
+  url: https://www.fit.hcmus.edu.vn/vn/Default.aspx?id=13304&tabid=292
+  type: organizer_announcement
+  accessed: '2026-12-13'
+- title: HCMUS-CTF 2020 qualification announcement
+  url: https://www.facebook.com/hcmus.compsec.club/posts/159111962480675
+  type: other
+  accessed: '2026-12-13'
+- title: HCMUS-CTF 2020 warm-up announcement
+  url: https://www.fit.hcmus.edu.vn/vn/Default.aspx?id=13054&tabid=292
+  type: organizer_announcement
+  accessed: '2026-12-13'
+challenge_materials_imported: false
+notes: The first edition. A warm-up round for HCMUS students ran 5–7 June 2020, followed by an online qualification on 6 September and a 32-hour final on 26–27 September. The final had 22 teams and 88 contestants; Capoo won with 4,202 points.

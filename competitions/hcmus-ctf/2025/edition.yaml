@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: hcmus-ctf-2025
+competition_id: hcmus-ctf
+year: 2025
+name: HCMUS-CTF 2025
+status: completed
+verification: corroborated
+dates:
+  start: '2025-07-19'
+  end: '2025-08-10'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: '[HCMUS-CTF 2025] - CHÍNH THỨC mở đăng ký'
+  url: https://www.facebook.com/fit.hcmus.hoatdong/posts/-hcmus-ctf-2025-ch%C3%ADnh-th%E1%BB%A9c-m%E1%BB%9F-%C4%91%C4%83ng-k%C3%BDsau-th%E1%BB%9Di-gian-chu%E1%BA%A9n-b%E1%BB%8B-k%E1%BB%B9-l%C6%B0%E1%BB%A1ng-cu%E1%BB%99c-thi-hc/1228779729041854
+  type: other
+  accessed: '2026-12-13'
+- title: Chúc mừng đội tuyển FunSociety xuất sắc giành Giải nhất cuộc thi HCMUS-CTF 2025
+  url: https://nc.uit.edu.vn/hoat-dong/chuc-mung-doi-tuyen-funsociety-xuat-sac-gianh-giai-nhat-cuoc-thi-hcmus-ctf-2025.html
+  type: organizer_announcement
+  accessed: '2026-12-13'
+- title: HCMUS CTF 2025 write-up
+  url: https://anpm2.github.io/posts/HCMUS-CTF_2025
+  type: writeup
+  accessed: '2026-12-13'
+challenge_materials_imported: false
+notes: Teams chose Bảng Tài Năng or Bảng Triển Vọng before the qualifier and could not change boards afterwards. UIT FunSociety won Bảng Tài Năng.

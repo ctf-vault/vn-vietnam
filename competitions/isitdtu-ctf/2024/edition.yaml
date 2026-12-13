@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: isitdtu-ctf-2024
+competition_id: isitdtu-ctf
+year: 2024
+name: ISITDTU CTF 2024
+status: completed
+verification: corroborated
+dates:
+  start: '2024-10-26'
+  end: '2024-12-08'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: ISITDTU CTF 2024 Quals — CTFtime
+  url: https://ctftime.org/event/2456
+  type: third_party_archive
+  accessed: '2026-12-13'
+- title: ISITDTU CTF 2024 Finals — CTFtime
+  url: https://ctftime.org/event/2510
+  type: third_party_archive
+  accessed: '2026-12-13'
+challenge_materials_imported: false
+notes: null

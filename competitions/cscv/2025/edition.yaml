@@ -1,0 +1,32 @@
+schema_version: '1.0'
+id: cscv-2025
+competition_id: cscv
+year: 2025
+name: Cuộc thi Sinh viên An ninh mạng 2025
+status: completed
+verification: corroborated
+dates:
+  start: '2025-10-18'
+  end: '2025-11-15'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: Cuộc thi Sinh viên An ninh Mạng 2025
+  url: https://nc.uit.edu.vn/hoat-dong/cuoc-thi-sinh-vien-an-ninh-mang-2025.html
+  type: organizer_announcement
+  accessed: '2026-12-13'
+- title: Phát động Cuộc thi Sinh viên An ninh mạng 2025
+  url: https://bocongan.gov.vn/bai-viet/phat-dong-cuoc-thi-sinh-vien-an-ninh-mang-2025-an-ninh-du-lieu-va-bao-ve-du-lieu-ca-nhan-1760081518
+  type: organizer_announcement
+  accessed: '2026-12-13'
+- title: Khai mạc vòng sơ khảo Cuộc thi Sinh viên An ninh mạng 2025
+  url: https://bocongan.gov.vn/bai-viet/khai-mac-vong-so-khao-cuoc-thi-sinh-vien-an-ninh-mang-2025-1760856222
+  type: organizer_announcement
+  accessed: '2026-12-13'
+- title: Học viện Công nghệ Bưu chính Viễn thông vô địch Cuộc thi Sinh viên An ninh mạng 2025
+  url: https://baochinhphu.vn/hoc-vien-cong-nghe-buu-chinh-vien-thong-vo-dich-cuoc-thi-sinh-vien-an-ninh-mang-2025-102251116113517967.htm
+  type: other
+  accessed: '2026-12-13'
+challenge_materials_imported: false
+notes: '18th edition overall and the first under the CSCV name. Theme: “An ninh dữ liệu và bảo vệ dữ liệu cá nhân”. The preliminary round was held online on 18 October 2025 with 327 teams and 1,265 students from 34 domestic and 26 international institutions in eight ASEAN countries and Japan. The final on 15 November 2025 had 76 teams: 20 in bảng A (attack-defense) and 56 in bảng B (jeopardy). PTIT won.'

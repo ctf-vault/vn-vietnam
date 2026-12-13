@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: final
+competition_id: digital-dragons-ctf
+edition_year: 2025
+division_id: null
+name: Final
+original_name: null
+sequence: 2
+type: final
+delivery: onsite
+description: null
+dates:
+  start: '2025-09-20'
+  end: '2025-09-21'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: DDC 2025 – A Convergence of Intelligence, Passion, and Technological Prowess in Cybersecurity
+  url: https://vku.udn.vn/ddc-2025-a-convergence-of-intelligence-passion-and-technological-prowess-in-cybersecurity
+  type: organizer_announcement
+  accessed: '2026-12-13'
+- title: Evvo Labs & VKU Empower the Next Generation of Vietnamese Cybersecurity Talent at Digital Dragons Challenge 2025
+  url: https://evvolabs.vn/evvolabs-vku-empower-the-next-generation-of-vietnamese-cybersecurity-talent-at-digital-dragons-ctf-2025
+  type: other
+  accessed: '2026-12-13'
+verification: corroborated
+notes: Final at VKU; 25 teams and 8 hours of competition. CyberCh1ck won.

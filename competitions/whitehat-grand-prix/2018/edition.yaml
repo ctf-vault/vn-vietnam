@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: whitehat-grand-prix-2018
+competition_id: whitehat-grand-prix
+year: 2018
+name: WhiteHat Grand Prix 2018
+status: completed
+verification: corroborated
+dates:
+  start: '2018-08-18'
+  end: '2018-11-01'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: WhiteHat Grand Prix 2018 – Quals — CTFtime
+  url: https://ctftime.org/event/656
+  type: third_party_archive
+  accessed: '2026-12-13'
+- title: WhiteHat Grand Prix 2018 – Final Round — CTFtime
+  url: https://ctftime.org/event/697
+  type: third_party_archive
+  accessed: '2026-12-13'
+challenge_materials_imported: false
+notes: null

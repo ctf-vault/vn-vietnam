@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: qualification
+competition_id: isitdtu-ctf
+edition_year: 2018
+division_id: null
+name: Qualification
+original_name: null
+sequence: 1
+type: qualification
+delivery: online
+description: null
+dates:
+  start: '2018-07-28'
+  end: '2018-07-28'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: ISITDTU CTF 2018 Quals — CTFtime
+  url: https://ctftime.org/event/642
+  type: third_party_archive
+  accessed: '2026-12-13'
+verification: corroborated
+notes: null

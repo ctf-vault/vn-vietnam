@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: final
+competition_id: hcmus-ctf
+edition_year: 2023
+division_id: null
+name: Final
+original_name: Vòng chung kết
+sequence: 2
+type: final
+delivery: onsite
+description: null
+dates:
+  start: '2023-05-21'
+  end: '2023-05-21'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: Đăng ký dự thi HCMUS-CTF 2023
+  url: https://www.fit.hcmus.edu.vn/tin-tuc/d/dang-ky-du-thi-hcmus-ctf-2023
+  type: organizer_announcement
+  accessed: '2026-12-13'
+- title: UIT tiếp tục khẳng định vị thế với lần thứ 3 “thống trị” cuộc thi ATTT HCMUS-CTF
+  url: https://tuyensinh.uit.edu.vn/uit-tiep-tuc-khang-dinh-vi-voi-lan-thu-3-thong-tri-cuoc-thi-attt-hcmus-ctf
+  type: organizer_announcement
+  accessed: '2026-12-13'
+verification: corroborated
+notes: Final held at HCMUS on 21 May 2023. Official announcement lists Bảng mở rộng and Bảng HCMUS; UIT swept the Bảng mở rộng podium.

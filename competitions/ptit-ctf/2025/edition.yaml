@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: ptit-ctf-2025
+competition_id: ptit-ctf
+year: 2025
+name: PTIT CTF 2025
+status: completed
+verification: corroborated
+dates:
+  start: '2025-08-23'
+  end: '2025-09-21'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: Nâng kỹ năng thực hành cho sinh viên an toàn thông tin qua cuộc thi PTIT CTF — VietnamNet
+  url: https://vietnamnet.vn/nang-ky-nang-thuc-hanh-cho-sinh-vien-an-toan-thong-tin-qua-cuoc-thi-ptit-ctf-2449212.html
+  type: other
+  accessed: '2026-12-13'
+challenge_materials_imported: false
+notes: The competition also served as a selection event for PTIT teams for national and international competitions.

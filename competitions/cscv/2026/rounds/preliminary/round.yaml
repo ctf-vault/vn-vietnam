@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: preliminary
+competition_id: cscv
+edition_year: 2026
+division_id: null
+name: Preliminary
+original_name: Vòng Sơ khảo
+sequence: 1
+type: preliminary
+delivery: online
+description: null
+dates:
+  start: '2026-09-25'
+  end: '2026-09-25'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: 334 đội thi tham dự Cuộc thi sinh viên An ninh mạng năm 2026
+  url: https://laodong.vn/cong-nghe/334-doi-thi-tham-du-cuoc-thi-sinh-vien-an-ninh-mang-nam-2026-1772393.ldo
+  type: other
+  accessed: '2026-12-13'
+verification: corroborated
+notes: Online preliminary; 334 teams from 70 institutions; 8 hours; 317 teams recorded valid scores.

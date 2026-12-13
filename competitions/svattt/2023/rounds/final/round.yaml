@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: final
+competition_id: svattt
+edition_year: 2023
+division_id: null
+name: Final
+original_name: Vòng chung khảo
+sequence: 2
+type: final
+delivery: hybrid
+description: null
+dates:
+  start: '2023-10-28'
+  end: '2023-11-11'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: Đội Galacticos đạt giải Nhất cuộc thi Sinh viên với An toàn thông tin ASEAN 2023
+  url: https://baoquangtri.vn/khoa-hoc-cong-nghe/202310/doi-galacticos-4869-dat-giai-nhat-cuoc-thi-sinh-vien-voi-an-toan-thong-tin-asean-2023-2213353
+  type: other
+  accessed: '2026-12-13'
+- title: 10 nước ASEAN tham gia cuộc thi Sinh viên với An toàn thông tin ASEAN
+  url: https://congdankhuyenhoc.vn/print/10-nuoc-asean-tham-gia-cuoc-thi-sinh-vien-voi-an-toan-thong-tin-asean-179231023232015867.htm
+  type: other
+  accessed: '2026-12-13'
+verification: corroborated
+notes: Chung khảo held on 28 October 2023 with 80 Vietnamese and 35 ASEAN teams; separate Jeopardy and Attack-Defense award categories. The Attack-Defense final among 20 teams followed on 11 November 2023.

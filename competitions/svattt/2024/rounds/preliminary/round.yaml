@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: preliminary
+competition_id: svattt
+edition_year: 2024
+division_id: null
+name: Preliminary
+original_name: Vòng sơ khảo
+sequence: 1
+type: preliminary
+delivery: online
+description: null
+dates:
+  start: '2024-10-05'
+  end: '2024-10-05'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: 83 đội vào thi chung khảo ‘Sinh viên với An toàn thông tin ASEAN 2024’
+  url: https://vietnamnet.vn/83-doi-vao-thi-chung-khao-sinh-vien-voi-an-toan-thong-tin-asean-2024-2329310.html
+  type: other
+  accessed: '2026-12-13'
+- title: Khởi động cuộc thi Sinh viên với An toàn thông tin ASEAN 2024
+  url: https://baochinhphu.vn/khoi-dong-cuoc-thi-sinh-vien-voi-an-toan-thong-tin-asean-2024-102240808074714645.htm
+  type: other
+  accessed: '2026-12-13'
+verification: corroborated
+notes: Online preliminary; 248 teams and nearly 1,000 students from 63 institutions in 10 ASEAN countries.

@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: final
+competition_id: hcmus-ctf
+edition_year: 2025
+division_id: null
+name: Final
+original_name: Vòng chung kết
+sequence: 2
+type: final
+delivery: unknown
+description: null
+dates:
+  start: '2025-08-10'
+  end: '2025-08-10'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: Chúc mừng đội tuyển FunSociety xuất sắc giành Giải nhất cuộc thi HCMUS-CTF 2025
+  url: https://nc.uit.edu.vn/hoat-dong/chuc-mung-doi-tuyen-funsociety-xuat-sac-gianh-giai-nhat-cuoc-thi-hcmus-ctf-2025.html
+  type: organizer_announcement
+  accessed: '2026-12-13'
+verification: corroborated
+notes: Final held on 10 August 2025. UIT FunSociety won Bảng Tài Năng; this was UIT’s fourth consecutive title.

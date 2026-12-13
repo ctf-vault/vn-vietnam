@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: whitehat-contest-2016
+competition_id: whitehat-contest
+year: 2016
+name: WhiteHat Contest 2016
+status: completed
+verification: corroborated
+dates:
+  start: '2016-06-25'
+  end: '2016-09-11'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: WhiteHat Contest 11 — CTFtime
+  url: https://ctftime.org/event/329
+  type: third_party_archive
+  accessed: '2026-12-13'
+- title: WhiteHat Contest 12 — CTFtime
+  url: https://ctftime.org/event/357
+  type: third_party_archive
+  accessed: '2026-12-13'
+challenge_materials_imported: false
+notes: CTFtime lists two separate WhiteHat Contest events in 2016 (Contest 11 and Contest 12). Because edition directories are keyed by year, both are recorded as rounds of the 2016 edition rather than as separate editions.

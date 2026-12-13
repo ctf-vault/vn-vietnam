@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: final
+competition_id: whitehat-grand-prix
+edition_year: 2020
+division_id: null
+name: Final Round
+original_name: null
+sequence: 2
+type: final
+delivery: online
+description: null
+dates:
+  start: '2020-12-27'
+  end: '2020-12-27'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: WhiteHat Grand Prix 06 – Final Round — CTFtime
+  url: https://ctftime.org/event/1181
+  type: third_party_archive
+  accessed: '2026-12-13'
+verification: corroborated
+notes: CTFtime marks the final round as online.

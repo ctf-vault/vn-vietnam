@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: quarterfinal
+competition_id: digital-dragons-ctf
+edition_year: 2024
+division_id: null
+name: Quarter-final
+original_name: null
+sequence: 2
+type: other
+delivery: online
+description: null
+dates:
+  start: null
+  end: null
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: Khởi động cuộc thi An toàn thông tin toàn quốc DDC 2024 lần thứ 2
+  url: https://vku.udn.vn/vi/khoi-dong-cuoc-thi-an-toan-thong-tin-toan-quoc-ddc-2024-lan-thu-2
+  type: organizer_announcement
+  accessed: '2026-12-13'
+verification: corroborated
+notes: Online quarter-final stage. The exact date was not stated.

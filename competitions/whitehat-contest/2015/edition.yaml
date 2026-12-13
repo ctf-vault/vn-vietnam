@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: whitehat-contest-2015
+competition_id: whitehat-contest
+year: 2015
+name: WhiteHat Contest 10
+status: completed
+verification: corroborated
+dates:
+  start: '2015-07-25'
+  end: '2015-07-25'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: WhiteHat Contest 10 — CTFtime
+  url: https://ctftime.org/event/226
+  type: third_party_archive
+  accessed: '2026-12-13'
+challenge_materials_imported: false
+notes: CTFtime lists WhiteHat Contest 10 as a single online jeopardy event.

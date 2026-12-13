@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: final
+competition_id: whitehat-grand-prix
+edition_year: 2018
+division_id: null
+name: Final Round
+original_name: null
+sequence: 2
+type: final
+delivery: onsite
+description: null
+dates:
+  start: '2018-11-01'
+  end: '2018-11-01'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: WhiteHat Grand Prix 2018 – Final Round — CTFtime
+  url: https://ctftime.org/event/697
+  type: third_party_archive
+  accessed: '2026-12-13'
+verification: corroborated
+notes: Attack-defense final held in Hanoi.

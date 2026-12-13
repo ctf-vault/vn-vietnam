@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: qualifier-3
+competition_id: digital-dragons-ctf
+edition_year: 2023
+division_id: null
+name: Qualifier Round 3
+original_name: null
+sequence: 3
+type: qualification
+delivery: online
+description: null
+dates:
+  start: '2023-09-03'
+  end: '2023-09-09'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: Digital Dragons Challenge - cuộc thi tìm kiếm tài năng an toàn thông tin toàn quốc lần đầu được tổ chức
+  url: https://tapchidongnama.vn/digital-dragons-challenge-cuoc-thi-tim-kiem-tai-nang-an-toan-thong-tin-toan-quoc-lan-dau-duoc-to-chuc/
+  type: other
+  accessed: '2026-12-13'
+verification: corroborated
+notes: Online qualifier round 3 of three.

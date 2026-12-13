@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: final
+competition_id: digital-dragons-ctf
+edition_year: 2024
+division_id: null
+name: Final
+original_name: null
+sequence: 4
+type: final
+delivery: onsite
+description: null
+dates:
+  start: '2024-09-21'
+  end: '2024-09-21'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: Chung kết cuộc thi tìm kiếm tài năng an toàn thông tin Việt Nam DDC 2024 lần thứ 2
+  url: https://vku.udn.vn/vi/chung-ket-cuoc-thi-tim-kiem-tai-nang-an-toan-thong-tin-viet-nam-ddc-2024-lan-thu-2
+  type: organizer_announcement
+  accessed: '2026-12-13'
+- title: 'The final round of Digital Dragons: The Cybersecurity Challenge DDC 2024'
+  url: https://vku.udn.vn/the-final-round-of-digital-dragons-the-cybersecurity-challenge-ddc-2024/
+  type: organizer_announcement
+  accessed: '2026-12-13'
+verification: corroborated
+notes: Final held at VKU on the same day as the semifinal; 10 teams competed; BlueCyber_1nt3rn (HCMUT) won.

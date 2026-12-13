@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: final
+competition_id: digital-dragons-ctf
+edition_year: 2026
+division_id: null
+name: Final
+original_name: null
+sequence: 2
+type: final
+delivery: onsite
+description: null
+dates:
+  start: '2026-09-19'
+  end: '2026-09-20'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: Digital Dragons CTF 2026 competition information
+  url: https://digitaldragonsctf.com/en/contest
+  type: official_website
+  accessed: '2026-12-13'
+- title: Sinh viên Đông Nam Á cùng tranh tài bảo vệ an ninh mạng tại DDC VKU 2026
+  url: https://tapchidongnama.vn/en/sinh-vien-dong-nam-a-cung-tranh-tai-bao-ve-an-ninh-mang-tai-ddc-vku-2026
+  type: other
+  accessed: '2026-12-13'
+verification: corroborated
+notes: Final at VKU; top 25 teams. The official page lists 19 September, while post-event reports describe a two-day final on 19–20 September. VSL.T1 (VKU) won.

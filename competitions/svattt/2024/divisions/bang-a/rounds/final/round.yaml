@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: final
+competition_id: svattt
+edition_year: 2024
+division_id: bang-a
+name: Final
+original_name: Vòng chung khảo
+sequence: 1
+type: final
+delivery: hybrid
+description: null
+dates:
+  start: '2024-10-19'
+  end: '2024-10-19'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: 83 đội vào thi chung khảo ‘Sinh viên với An toàn thông tin ASEAN 2024’
+  url: https://vietnamnet.vn/83-doi-vao-thi-chung-khao-sinh-vien-voi-an-toan-thong-tin-asean-2024-2329310.html
+  type: other
+  accessed: '2026-12-13'
+verification: corroborated
+notes: Attack-defense final; 20 teams. 19 Vietnamese teams competed onsite in Hanoi and Ho Chi Minh City; the Singapore team competed online.

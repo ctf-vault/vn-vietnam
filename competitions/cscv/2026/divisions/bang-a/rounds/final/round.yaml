@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: final
+competition_id: cscv
+edition_year: 2026
+division_id: bang-a
+name: Final
+original_name: Vòng Chung khảo
+sequence: 1
+type: final
+delivery: onsite
+description: null
+dates:
+  start: '2026-10-16'
+  end: '2026-10-16'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: 67 đội tuyển tranh tài tại vòng Chung khảo Cuộc thi “Sinh viên an ninh mạng 2026”
+  url: https://www.bocongan.gov.vn/bai-viet/67-doi-tuyen-tranh-tai-tai-vong-chung-khao-cuoc-thi-sinh-vien-an-ninh-mang-2026-1792121809
+  type: organizer_announcement
+  accessed: '2026-12-13'
+- title: Sinh viên Học viện Công nghệ bưu chính viễn thông giành giải nhất “Sinh viên an ninh mạng 2026”
+  url: https://tuoitre.vn/sinh-vien-hoc-vien-cong-nghe-buu-chinh-vien-thong-gianh-giai-nhat-sinh-vien-an-ninh-mang-2026-100261016190918206.htm
+  type: other
+  accessed: '2026-12-13'
+verification: corroborated
+notes: Attack-defense final; 20 teams; held onsite at A05 in Hanoi.

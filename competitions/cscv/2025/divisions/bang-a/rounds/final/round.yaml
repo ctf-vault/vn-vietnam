@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: final
+competition_id: cscv
+edition_year: 2025
+division_id: bang-a
+name: Final
+original_name: Vòng Chung Kết
+sequence: 1
+type: final
+delivery: onsite
+description: null
+dates:
+  start: '2025-11-15'
+  end: '2025-11-15'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: Cuộc thi Sinh viên An ninh Mạng 2025
+  url: https://nc.uit.edu.vn/hoat-dong/cuoc-thi-sinh-vien-an-ninh-mang-2025.html
+  type: organizer_announcement
+  accessed: '2026-12-13'
+- title: Học viện Công nghệ Bưu chính Viễn thông vô địch Cuộc thi Sinh viên An ninh mạng 2025
+  url: https://baochinhphu.vn/hoc-vien-cong-nghe-buu-chinh-vien-thong-vo-dich-cuoc-thi-sinh-vien-an-ninh-mang-2025-102251116113517967.htm
+  type: other
+  accessed: '2026-12-13'
+verification: corroborated
+notes: Attack-defense final; 20 teams; 88 matches over 8 hours; three international teams took part.

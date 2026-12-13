@@ -1,0 +1,39 @@
+schema_version: '1.0'
+id: cscv
+name: Cuộc thi Sinh viên An ninh mạng
+country: VN
+organizer:
+  name: National Cyber Security Association (NCA)
+  website: https://nca.org.vn/
+website: https://cscv.vn/
+description: Annual national student cybersecurity competition organized by the National Cyber Security Association (NCA), with the Department of Cybersecurity (A05) of the Ministry of Public Security and the Ministry of Education and Training. It continues the Sinh viên với An toàn thông tin ASEAN (ASCIS) series.
+metadata:
+  established_year: 2025
+  recurring: true
+  formats:
+  - jeopardy
+  - attack-defense
+status: active
+verification: corroborated
+references:
+- title: Cuộc thi Sinh viên An ninh mạng official site
+  url: https://cscv.vn/
+  type: official_website
+  accessed: '2026-12-13'
+- title: Hiệp hội An ninh mạng quốc gia (NCA)
+  url: https://nca.org.vn/
+  type: official_website
+  accessed: '2026-12-13'
+- title: Phát động Cuộc thi Sinh viên An ninh mạng 2025
+  url: https://bocongan.gov.vn/bai-viet/phat-dong-cuoc-thi-sinh-vien-an-ninh-mang-2025-an-ninh-du-lieu-va-bao-ve-du-lieu-ca-nhan-1760081518
+  type: organizer_announcement
+  accessed: '2026-12-13'
+- title: Cuộc thi Sinh viên An ninh Mạng 2025
+  url: https://nc.uit.edu.vn/hoat-dong/cuoc-thi-sinh-vien-an-ninh-mang-2025.html
+  type: organizer_announcement
+  accessed: '2026-12-13'
+- title: 67 đội tuyển tranh tài tại vòng Chung khảo Cuộc thi “Sinh viên an ninh mạng 2026”
+  url: https://www.bocongan.gov.vn/bai-viet/67-doi-tuyen-tranh-tai-tai-vong-chung-khao-cuoc-thi-sinh-vien-an-ninh-mang-2026-1792121809
+  type: organizer_announcement
+  accessed: '2026-12-13'
+notes: CSCV 2025 was described as inheriting the ASCIS/SVATTT platform and as the 18th edition overall; CSCV 2026 was the 19th. The predecessor SVATTT record covers 2023–2024. Challenge materials have not been imported.

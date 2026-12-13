@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: qualification
+competition_id: digital-dragons-ctf
+edition_year: 2025
+division_id: null
+name: Qualifier
+original_name: null
+sequence: 1
+type: qualification
+delivery: online
+description: null
+dates:
+  start: '2025-08-23'
+  end: '2025-08-24'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: 'Digital Dragons: The Cybersecurity Challenge DDC 2025 officially kicks off at VKU'
+  url: https://vku.udn.vn/digital-dragons-the-cybersecurity-challenge-ddc-2025-officially-kicks-off-at-vku
+  type: organizer_announcement
+  accessed: '2026-12-13'
+verification: corroborated
+notes: Online qualifier; 146 teams and 573 contestants from 28 universities.

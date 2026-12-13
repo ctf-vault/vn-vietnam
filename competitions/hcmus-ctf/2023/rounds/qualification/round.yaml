@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: qualification
+competition_id: hcmus-ctf
+edition_year: 2023
+division_id: null
+name: Qualification
+original_name: Vòng loại
+sequence: 1
+type: qualification
+delivery: online
+description: null
+dates:
+  start: '2023-05-06'
+  end: '2023-05-07'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: HCMUS CTF 2023 Qualifications — CTFtime
+  url: https://ctftime.org/event/1944
+  type: third_party_archive
+  accessed: '2026-12-13'
+verification: corroborated
+notes: Online jeopardy qualifier; CTFtime records 92 teams.

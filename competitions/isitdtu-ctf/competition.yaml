@@ -1,0 +1,31 @@
+schema_version: '1.0'
+id: isitdtu-ctf
+name: ISITDTU CTF
+country: VN
+organizer:
+  name: ISITDTU
+  website: https://isitdtu.com/
+website: https://ctf.isitdtu.com/
+description: Annual CTF organized by ISITDTU at Duy Tan University in Da Nang, with an online qualification and a final round.
+metadata:
+  established_year: 2018
+  recurring: true
+  formats:
+  - jeopardy
+  - attack-defense
+status: unknown
+verification: corroborated
+references:
+- title: ISITDTU CTF — CTFtime
+  url: https://ctftime.org/ctf/258
+  type: third_party_archive
+  accessed: '2026-12-13'
+- title: ISITDTU CTF
+  url: https://ctf.isitdtu.com/
+  type: official_website
+  accessed: '2026-12-13'
+- title: Duy Tan University — ISITDTU CTF announcement
+  url: https://duytan.edu.vn/news/NewsDetail.aspx?id=4279&pid=2064&lang=en-US
+  type: organizer_announcement
+  accessed: '2026-12-13'
+notes: CTFtime documents editions from 2018 through 2024. The 2024 final used an attack-defense format; earlier finals are listed as jeopardy on CTFtime. No edition after 2024 was found in the cited sources at access time.

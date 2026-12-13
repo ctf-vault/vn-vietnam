@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: whitehat-grand-prix-2015
+competition_id: whitehat-grand-prix
+year: 2015
+name: WhiteHat Grand Prix 2015
+status: completed
+verification: corroborated
+dates:
+  start: '2015-10-24'
+  end: '2015-12-19'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: WhiteHat Grand Prix – Qualification Round 2015 — CTFtime
+  url: https://ctftime.org/event/246
+  type: third_party_archive
+  accessed: '2026-12-13'
+- title: WhiteHat Grand Prix – Final Round 2015 — CTFtime
+  url: https://ctftime.org/event/255
+  type: third_party_archive
+  accessed: '2026-12-13'
+challenge_materials_imported: false
+notes: null

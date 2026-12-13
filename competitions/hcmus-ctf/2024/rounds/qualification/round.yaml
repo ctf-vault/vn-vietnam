@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: qualification
+competition_id: hcmus-ctf
+edition_year: 2024
+division_id: null
+name: Qualification
+original_name: Vòng loại
+sequence: 1
+type: qualification
+delivery: online
+description: null
+dates:
+  start: '2024-11-17'
+  end: '2024-11-17'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: Đăng ký tham gia thi đấu An toàn Thông tin trường ĐH Khoa học tự nhiên - HCMUS-CTF 2024
+  url: https://www.fit.hcmus.edu.vn/tin-tuc/d/dang-ky-tham-gia-thi-dau-an-toan-thong-tin-truong-dh-khoa-hoc-tu-nhien-hcmus-ctf-2024
+  type: organizer_announcement
+  accessed: '2026-12-13'
+verification: corroborated
+notes: 8-hour online jeopardy qualifier.

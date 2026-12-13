@@ -1,0 +1,38 @@
+schema_version: '1.0'
+id: hcmus-ctf
+name: HCMUS-CTF
+country: VN
+organizer:
+  name: Computer Security Club, Faculty of Information Technology, University of Science (VNUHCM)
+  website: https://www.fit.hcmus.edu.vn/
+website: https://ctf.blackpinker.com/
+description: Annual student information security competition organized by the Computer Security Club of the Faculty of Information Technology, University of Science, Vietnam National University Ho Chi Minh City.
+metadata:
+  established_year: 2020
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: corroborated
+references:
+- title: HCMUS CTF — CTFtime
+  url: https://ctftime.org/ctf/902
+  type: third_party_archive
+  accessed: '2026-12-13'
+- title: HCMUS CTF official site
+  url: https://ctf.blackpinker.com/
+  type: official_website
+  accessed: '2026-12-13'
+- title: 'HCMUS-CTF 2020: Phát triển niềm đam mê về An toàn thông tin cho sinh viên'
+  url: https://hcmus.edu.vn/hcmus-ctf-2020-phat-trien-niem-dam-me-ve-an-toan-thong-tin-cho-sinh-vien-truong-dai-hoc-khoa-hoc-tu-nhien-dhqg-hcm/
+  type: organizer_announcement
+  accessed: '2026-12-13'
+- title: Đăng ký dự thi HCMUS-CTF 2023
+  url: https://www.fit.hcmus.edu.vn/tin-tuc/d/dang-ky-du-thi-hcmus-ctf-2023
+  type: organizer_announcement
+  accessed: '2026-12-13'
+- title: 'Chung kết HCMUS-CTF 2026: Khép lại mùa giải đầy kịch tính và ấn tượng'
+  url: https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&id=17442
+  type: organizer_announcement
+  accessed: '2026-12-13'
+notes: Editions from 2020 through 2026 were verified. Award boards have varied by edition and are recorded in edition notes rather than modeled as divisions. Challenge materials have not been imported.

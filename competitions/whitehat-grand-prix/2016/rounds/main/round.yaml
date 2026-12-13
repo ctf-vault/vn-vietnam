@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: main
+competition_id: whitehat-grand-prix
+edition_year: 2016
+division_id: null
+name: WhiteHat Grand Prix 2016
+original_name: null
+sequence: 1
+type: other
+delivery: online
+description: null
+dates:
+  start: '2016-12-17'
+  end: '2016-12-18'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: WhiteHat Grand Prix 2016 — CTFtime
+  url: https://ctftime.org/event/398
+  type: third_party_archive
+  accessed: '2026-12-13'
+verification: corroborated
+notes: Single documented stage; no qualification/final split is recorded on CTFtime.

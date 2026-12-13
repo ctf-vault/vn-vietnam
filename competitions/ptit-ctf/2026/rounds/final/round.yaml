@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: final
+competition_id: ptit-ctf
+edition_year: 2026
+division_id: null
+name: Final
+original_name: Vòng chung kết
+sequence: 2
+type: final
+delivery: onsite
+description: null
+dates:
+  start: '2026-09-13'
+  end: '2026-09-13'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: PTIT CTF 2026 introduces the practical Attack and Defense format — Vietnam.vn
+  url: https://www.vietnam.vn/en/ptit-ctf-2026-dua-the-thuc-thuc-chien-tan-cong-va-phong-thu-vao-san-choi-cap-truong
+  type: other
+  accessed: '2026-12-13'
+verification: corroborated
+notes: Held in Hanoi with 30 teams advancing from the preliminary round.

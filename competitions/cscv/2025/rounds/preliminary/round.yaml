@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: preliminary
+competition_id: cscv
+edition_year: 2025
+division_id: null
+name: Preliminary
+original_name: Vòng Loại
+sequence: 1
+type: preliminary
+delivery: online
+description: null
+dates:
+  start: '2025-10-18'
+  end: '2025-10-18'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: Khai mạc vòng sơ khảo Cuộc thi Sinh viên An ninh mạng 2025
+  url: https://bocongan.gov.vn/bai-viet/khai-mac-vong-so-khao-cuoc-thi-sinh-vien-an-ninh-mang-2025-1760856222
+  type: organizer_announcement
+  accessed: '2026-12-13'
+verification: corroborated
+notes: Online preliminary; 327 teams and 1,265 students; 21 challenges over 8 hours.

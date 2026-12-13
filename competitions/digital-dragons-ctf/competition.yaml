@@ -1,0 +1,34 @@
+schema_version: '1.0'
+id: digital-dragons-ctf
+name: 'Digital Dragons: The Cybersecurity Challenge'
+country: VN
+organizer:
+  name: Vietnam–Korea University of Information and Communication Technology (VKU) and Evvo Labs
+  website: https://vku.udn.vn/
+website: https://digitaldragonsctf.com/
+description: Annual student cybersecurity competition co-organized by the Vietnam–Korea University of Information and Communication Technology (VKU) and Evvo Labs (Singapore), with professional sponsorship from the National Cybersecurity Association (NCA).
+metadata:
+  established_year: 2023
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: corroborated
+references:
+- title: Digital Dragons CTF official site
+  url: https://digitaldragonsctf.com/
+  type: official_website
+  accessed: '2026-12-13'
+- title: Vòng chung kết cuộc thi An toàn thông tin Việt Nam Digital Dragons 2023
+  url: https://vku.udn.vn/vi/vong-chung-ket-cuoc-thi-an-toan-thong-tin-viet-nam-digital-dragons-the-cybersecurity-challenge-2023/
+  type: organizer_announcement
+  accessed: '2026-12-13'
+- title: Khởi động cuộc thi An toàn thông tin toàn quốc DDC 2024 lần thứ 2
+  url: https://vku.udn.vn/vi/khoi-dong-cuoc-thi-an-toan-thong-tin-toan-quoc-ddc-2024-lan-thu-2
+  type: organizer_announcement
+  accessed: '2026-12-13'
+- title: DDC 2025 – A Convergence of Intelligence, Passion, and Technological Prowess in Cybersecurity
+  url: https://vku.udn.vn/ddc-2025-a-convergence-of-intelligence-passion-and-technological-prowess-in-cybersecurity
+  type: organizer_announcement
+  accessed: '2026-12-13'
+notes: 'Editions from 2023 through 2026 were verified. The event is called Digital Dragons: The Cybersecurity Challenge (DDC); the official site also uses the short name Digital Dragons CTF. Challenge materials have not been imported.'

@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: qualification
+competition_id: hcmus-ctf
+edition_year: 2021
+division_id: null
+name: Qualification
+original_name: Vòng loại
+sequence: 1
+type: qualification
+delivery: online
+description: null
+dates:
+  start: '2021-05-21'
+  end: '2021-05-23'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: HCMUS 2021 Group Round CTF Writeups
+  url: https://pwnyniche.github.io/ctf/writeups/2021/05/24/hcmus-ctf.html
+  type: writeup
+  accessed: '2026-12-13'
+verification: corroborated
+notes: 48-hour online qualifier.

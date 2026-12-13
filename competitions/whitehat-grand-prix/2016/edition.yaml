@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: whitehat-grand-prix-2016
+competition_id: whitehat-grand-prix
+year: 2016
+name: WhiteHat Grand Prix 2016
+status: completed
+verification: corroborated
+dates:
+  start: '2016-12-17'
+  end: '2016-12-18'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: WhiteHat Grand Prix 2016 — CTFtime
+  url: https://ctftime.org/event/398
+  type: third_party_archive
+  accessed: '2026-12-13'
+challenge_materials_imported: false
+notes: CTFtime records a single online jeopardy event. A separate final round is not documented in the cited source.

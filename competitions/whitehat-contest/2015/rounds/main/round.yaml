@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: main
+competition_id: whitehat-contest
+edition_year: 2015
+division_id: null
+name: WhiteHat Contest 10
+original_name: null
+sequence: 1
+type: other
+delivery: online
+description: null
+dates:
+  start: '2015-07-25'
+  end: '2015-07-25'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: WhiteHat Contest 10 — CTFtime
+  url: https://ctftime.org/event/226
+  type: third_party_archive
+  accessed: '2026-12-13'
+verification: corroborated
+notes: Single-stage event; no qualification/final split is documented.

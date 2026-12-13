@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: final
+competition_id: cscv
+edition_year: 2025
+division_id: bang-b
+name: Final
+original_name: Vòng Chung Kết
+sequence: 1
+type: final
+delivery: online
+description: null
+dates:
+  start: '2025-11-15'
+  end: '2025-11-15'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: Cuộc thi Sinh viên An ninh Mạng 2025
+  url: https://nc.uit.edu.vn/hoat-dong/cuoc-thi-sinh-vien-an-ninh-mang-2025.html
+  type: organizer_announcement
+  accessed: '2026-12-13'
+verification: corroborated
+notes: Jeopardy final; 56 teams; held online.

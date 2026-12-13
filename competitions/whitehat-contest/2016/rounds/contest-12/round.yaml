@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: contest-12
+competition_id: whitehat-contest
+edition_year: 2016
+division_id: null
+name: WhiteHat Contest 12
+original_name: null
+sequence: 2
+type: other
+delivery: online
+description: null
+dates:
+  start: '2016-09-10'
+  end: '2016-09-11'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: WhiteHat Contest 12 — CTFtime
+  url: https://ctftime.org/event/357
+  type: third_party_archive
+  accessed: '2026-12-13'
+verification: corroborated
+notes: Separate online contest held in September 2016.

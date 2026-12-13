@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: svattt-2024
+competition_id: svattt
+year: 2024
+name: Sinh viên với An toàn thông tin ASEAN 2024
+status: completed
+verification: corroborated
+dates:
+  start: '2024-10-05'
+  end: '2024-10-19'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: 83 đội vào thi chung khảo ‘Sinh viên với An toàn thông tin ASEAN 2024’
+  url: https://vietnamnet.vn/83-doi-vao-thi-chung-khao-sinh-vien-voi-an-toan-thong-tin-asean-2024-2329310.html
+  type: other
+  accessed: '2026-12-13'
+- title: Kỹ thuật mật mã giành giải Nhất Sinh viên với An toàn thông tin ASEAN 2024
+  url: https://vietnamnet.vn/ky-thuat-mat-ma-gianh-giai-nhat-sinh-vien-voi-an-toan-thong-tin-asean-2024-2333589.html
+  type: other
+  accessed: '2026-12-13'
+- title: Khởi động cuộc thi Sinh viên với An toàn thông tin ASEAN 2024
+  url: https://baochinhphu.vn/khoi-dong-cuoc-thi-sinh-vien-voi-an-toan-thong-tin-asean-2024-102240808074714645.htm
+  type: other
+  accessed: '2026-12-13'
+challenge_materials_imported: false
+notes: '17th edition and the first year with bảng A and bảng B. The preliminary round was held online on 5 October 2024 with 248 teams and nearly 1,000 students from 63 institutions in 10 ASEAN countries. The final round on 19 October 2024 had 83 teams: 56 Vietnamese teams competed at Hanoi and Ho Chi Minh City, while 27 ASEAN teams competed online. Bảng A had 20 teams in attack-defense; bảng B had 63 teams in jeopardy. The final lasted 8 hours.'

@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: ptit-ctf-2026
+competition_id: ptit-ctf
+year: 2026
+name: PTIT CTF 2026
+status: completed
+verification: corroborated
+dates:
+  start: '2026-08-22'
+  end: '2026-09-13'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: PTIT CTF 2026 introduces the practical Attack and Defense format — Vietnam.vn
+  url: https://www.vietnam.vn/en/ptit-ctf-2026-dua-the-thuc-thuc-chien-tan-cong-va-phong-thu-vao-san-choi-cap-truong
+  type: other
+  accessed: '2026-12-13'
+challenge_materials_imported: false
+notes: The 2026 edition combined Jeopardy and Attack & Defense, the first time Attack & Defense was used at the school level.

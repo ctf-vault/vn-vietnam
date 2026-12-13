@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: final
+competition_id: hcmus-ctf
+edition_year: 2026
+division_id: null
+name: Final
+original_name: Vòng chung kết
+sequence: 2
+type: final
+delivery: onsite
+description: null
+dates:
+  start: '2026-06-14'
+  end: '2026-06-14'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: 'Chung kết HCMUS-CTF 2026: Khép lại mùa giải đầy kịch tính và ấn tượng'
+  url: https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&id=17442
+  type: organizer_announcement
+  accessed: '2026-12-13'
+- title: 5 năm liên tiếp sinh viên UIT giữ vững vị trí dẫn đầu tại HCMUS-CTF
+  url: https://www.uit.edu.vn/bai-viet/5-nam-lien-tiep-sinh-vien-uit-giu-vung-vi-tri-dan-dau-tai-hcmus-ctf
+  type: organizer_announcement
+  accessed: '2026-12-13'
+verification: corroborated
+notes: 8-hour onsite final at HCMUS; 25 finalists; UIT-CrownStorm won Bảng Tài Năng with 4,121 points.

@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: digital-dragons-ctf-2026
+competition_id: digital-dragons-ctf
+year: 2026
+name: Digital Dragons CTF 2026
+status: completed
+verification: corroborated
+dates:
+  start: '2026-08-23'
+  end: '2026-09-20'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: Digital Dragons CTF 2026 competition information
+  url: https://digitaldragonsctf.com/en/contest
+  type: official_website
+  accessed: '2026-12-13'
+- title: Sinh viên Đông Nam Á cùng tranh tài bảo vệ an ninh mạng tại DDC VKU 2026
+  url: https://tapchidongnama.vn/en/sinh-vien-dong-nam-a-cung-tranh-tai-bao-ve-an-ninh-mang-tai-ddc-vku-2026
+  type: other
+  accessed: '2026-12-13'
+challenge_materials_imported: false
+notes: Fourth edition. The 24-hour online qualifier was held on 23 August 2026 with 15 challenges. The final was held at VKU on 19–20 September 2026 with the top 25 teams; reports also describe a Bảng Triển vọng side board with 14 VKU teams. VSL.T1 (VKU) won. The official competition page lists the final on 19 September, while post-event reports describe a two-day final.

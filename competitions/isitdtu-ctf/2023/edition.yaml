@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: isitdtu-ctf-2023
+competition_id: isitdtu-ctf
+year: 2023
+name: ISITDTU CTF 2023
+status: completed
+verification: corroborated
+dates:
+  start: '2023-10-14'
+  end: '2023-12-10'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: ISITDTU CTF 2023 Quals — CTFtime
+  url: https://ctftime.org/event/2080
+  type: third_party_archive
+  accessed: '2026-12-13'
+- title: ISITDTU CTF 2023 Finals — CTFtime
+  url: https://ctftime.org/event/2090
+  type: third_party_archive
+  accessed: '2026-12-13'
+challenge_materials_imported: false
+notes: null
