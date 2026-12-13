@@ -1,2 +1,113 @@
 schema_version: "1.0"
-candidates: []
+candidates:
+  - name: BKCTF
+    possible_id: bkctf
+    status: needs_scope_review
+    reason: >-
+      CTF organized by the School of Information and Communication Technology
+      (SoICT), Hanoi University of Science and Technology, with the BKSec
+      student club. A 2021 edition (as BKSEC CTF) and a 2023 edition
+      co-organized with SoICT are documented, but the official ctf.bksec.vn
+      site says BKCTF is paused. There is no stable public event series with an
+      edition list and per-edition dates.
+    next_steps:
+      - Establish whether BKCTF 2021, BKCTF 2023, and any other editions form
+        one recurring series.
+      - Confirm whether the event is active, paused, or discontinued before
+        creating edition records.
+    references:
+      - title: BKSec club page (SoICT, HUST)
+        url: https://soict.hust.edu.vn/bksec.html
+        type: organizer_announcement
+        accessed: "2026-12-13"
+      - title: BKSEC official site
+        url: https://ctf.bksec.vn/
+        type: official_website
+        accessed: "2026-12-13"
+
+  - name: BKISC CTF
+    possible_id: bkisc-ctf
+    status: needs_scope_review
+    reason: >-
+      Online jeopardy CTF hosted by the Bach Khoa Information Security Club
+      (BKISC) at Ho Chi Minh City University of Technology (VNUHCM). The
+      official site ctf.bkisc.com and CTFtime series 1390 establish a BKISC CTF
+      2026 event on 9–10 May 2026 (243 teams) and a listed BKISC CTF 2025 on
+      1–2 December 2025. BKISC also ran separate recruitment events, so the
+      public CTF series and the recruitment CTF have not been separated with
+      confidence, and earlier editions are unverified.
+    next_steps:
+      - Separate the public BKISC CTF series from BKISC recruitment events.
+      - Confirm the 2025 event details and any editions before 2025.
+    references:
+      - title: BKISC CTF 2026 — CTFtime
+        url: https://ctftime.org/event/2927
+        type: third_party_archive
+        accessed: "2026-12-13"
+      - title: BKISC CTF series — CTFtime
+        url: https://ctftime.org/ctf/1390
+        type: third_party_archive
+        accessed: "2026-12-13"
+      - title: BKISC official site
+        url: https://ctf.bkisc.com/
+        type: official_website
+        accessed: "2026-12-13"
+      - title: BKISC club site
+        url: https://bkisc.com/
+        type: official_website
+        accessed: "2026-12-13"
+
+  - name: CSTV CTF
+    possible_id: cstv-ctf
+    status: needs_scope_review
+    reason: >-
+      Online CTF held on 6 January 2024 under the name CSTV Capture The Flag
+      2023, organized by VSEC within the Làng Công nghệ an toàn không gian
+      mạng track of TECHFEST. The edition is documented (40 teams from 19
+      universities, 8 hours, winner KCSC.firstdance), but the event-year naming
+      is ambiguous and no 2024 or 2025 recurrence was found, so a single-edition
+      event has not been promoted.
+    next_steps:
+      - Establish the official edition year, because the event was branded
+        2023 but held on 2024-01-06.
+      - Confirm whether CSTV CTF recurred after the 2023/2024 edition.
+    references:
+      - title: CSTV Capture The Flag 2023 — cuộc thi uy tín nhất để tìm kiếm các pentester tương lai
+        url: https://vsec.com.vn/cstv-capture-the-flag-2023-ctf-cuoc-thi-uy-tin-nhat-de-tim-kiem-cac-pentester-tuong-lai/27901/
+        type: organizer_announcement
+        accessed: "2026-12-13"
+      - title: Sinh viên Kỹ thuật mật mã giành giải Nhất cuộc thi CSTV Capture The Flag 2023
+        url: https://vietnamnet.vn/sinh-vien-ky-thuat-mat-ma-gianh-giai-nhat-cuoc-thi-cstv-capture-the-flag-2023-2237192.html
+        type: other
+        accessed: "2026-12-13"
+
+  - name: HCMUTE CTF
+    possible_id: hcmute-ctf
+    status: needs_scope_review
+    reason: >-
+      CTF associated with Ho Chi Minh City University of Technology and
+      Education (HCMUTE) and its HCMUTE Information Security Club. An official
+      ctf.hcmute.edu.vn site and an FIT/HCMUTE article describe a 2026
+      “Cuộc thi Sinh viên Với An Toàn Thông Tin”, but the fetched pages do not
+      expose competition dates, rounds, or a format, and no earlier edition was
+      established.
+    next_steps:
+      - Confirm the 2026 event dates, rounds, format, and organizer unit.
+      - Establish whether HCMUTE CTF is recurring or a one-off event.
+    references:
+      - title: HCMUTE CTF 2026 site
+        url: https://ctf.hcmute.edu.vn/
+        type: official_website
+        accessed: "2026-12-13"
+      - title: Cuộc thi Sinh viên với An toàn thông tin - CTF HCMUTE 2026
+        url: https://fit.hcmute.edu.vn/bai-viet/cuoc-thi-sinh-vien-voi-an-toan-thong-tin-ctf-hcm-ute-2026
+        type: organizer_announcement
+        accessed: "2026-12-13"
+
+  - name: VNCTF
+    possible_id: vnctf
+    status: excluded_pending_evidence
+    reason: >-
+      Despite the name, VNCTF is organized by the Chinese V&N/W&M team, not a
+      Vietnamese entity. It is out of scope for this archive unless evidence
+      of Vietnamese organization is found.

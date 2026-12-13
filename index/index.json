@@ -1,4 +1,820 @@
 {
-  "competitions": [],
+  "competitions": [
+    {
+      "editions": [
+        {
+          "divisions": [
+            {
+              "id": "bang-a",
+              "name": "Bảng A"
+            },
+            {
+              "id": "bang-b",
+              "name": "Bảng B"
+            }
+          ],
+          "name": "Cuộc thi Sinh viên An ninh mạng 2025",
+          "path": "competitions/cscv/2025",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": "bang-a",
+              "id": "final",
+              "name": "Final",
+              "path": "competitions/cscv/2025/divisions/bang-a/rounds/final"
+            },
+            {
+              "challenges": [],
+              "division_id": "bang-b",
+              "id": "final",
+              "name": "Final",
+              "path": "competitions/cscv/2025/divisions/bang-b/rounds/final"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "preliminary",
+              "name": "Preliminary",
+              "path": "competitions/cscv/2025/rounds/preliminary"
+            }
+          ],
+          "year": 2025
+        },
+        {
+          "divisions": [
+            {
+              "id": "bang-a",
+              "name": "Bảng A"
+            },
+            {
+              "id": "bang-b",
+              "name": "Bảng B"
+            }
+          ],
+          "name": "Cuộc thi Sinh viên An ninh mạng 2026",
+          "path": "competitions/cscv/2026",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": "bang-a",
+              "id": "final",
+              "name": "Final",
+              "path": "competitions/cscv/2026/divisions/bang-a/rounds/final"
+            },
+            {
+              "challenges": [],
+              "division_id": "bang-b",
+              "id": "final",
+              "name": "Final",
+              "path": "competitions/cscv/2026/divisions/bang-b/rounds/final"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "preliminary",
+              "name": "Preliminary",
+              "path": "competitions/cscv/2026/rounds/preliminary"
+            }
+          ],
+          "year": 2026
+        }
+      ],
+      "id": "cscv",
+      "name": "Cuộc thi Sinh viên An ninh mạng",
+      "path": "competitions/cscv"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "Digital Dragons: The Cybersecurity Challenge 2023",
+          "path": "competitions/digital-dragons-ctf/2023",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "final",
+              "name": "Final",
+              "path": "competitions/digital-dragons-ctf/2023/rounds/final"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "qualifier-1",
+              "name": "Qualifier Round 1",
+              "path": "competitions/digital-dragons-ctf/2023/rounds/qualifier-1"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "qualifier-2",
+              "name": "Qualifier Round 2",
+              "path": "competitions/digital-dragons-ctf/2023/rounds/qualifier-2"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "qualifier-3",
+              "name": "Qualifier Round 3",
+              "path": "competitions/digital-dragons-ctf/2023/rounds/qualifier-3"
+            }
+          ],
+          "year": 2023
+        },
+        {
+          "divisions": [],
+          "name": "Digital Dragons: The Cybersecurity Challenge 2024",
+          "path": "competitions/digital-dragons-ctf/2024",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "final",
+              "name": "Final",
+              "path": "competitions/digital-dragons-ctf/2024/rounds/final"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "preliminary",
+              "name": "Preliminary",
+              "path": "competitions/digital-dragons-ctf/2024/rounds/preliminary"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "quarterfinal",
+              "name": "Quarter-final",
+              "path": "competitions/digital-dragons-ctf/2024/rounds/quarterfinal"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "semifinal",
+              "name": "Semifinal",
+              "path": "competitions/digital-dragons-ctf/2024/rounds/semifinal"
+            }
+          ],
+          "year": 2024
+        },
+        {
+          "divisions": [],
+          "name": "Digital Dragons: The Cybersecurity Challenge 2025",
+          "path": "competitions/digital-dragons-ctf/2025",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "final",
+              "name": "Final",
+              "path": "competitions/digital-dragons-ctf/2025/rounds/final"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "qualification",
+              "name": "Qualifier",
+              "path": "competitions/digital-dragons-ctf/2025/rounds/qualification"
+            }
+          ],
+          "year": 2025
+        },
+        {
+          "divisions": [],
+          "name": "Digital Dragons CTF 2026",
+          "path": "competitions/digital-dragons-ctf/2026",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "final",
+              "name": "Final",
+              "path": "competitions/digital-dragons-ctf/2026/rounds/final"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "qualification",
+              "name": "Qualifier",
+              "path": "competitions/digital-dragons-ctf/2026/rounds/qualification"
+            }
+          ],
+          "year": 2026
+        }
+      ],
+      "id": "digital-dragons-ctf",
+      "name": "Digital Dragons: The Cybersecurity Challenge",
+      "path": "competitions/digital-dragons-ctf"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "HCMUS-CTF 2020",
+          "path": "competitions/hcmus-ctf/2020",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "final",
+              "name": "Final",
+              "path": "competitions/hcmus-ctf/2020/rounds/final"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "qualification",
+              "name": "Qualification",
+              "path": "competitions/hcmus-ctf/2020/rounds/qualification"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "warmup",
+              "name": "Warm-up",
+              "path": "competitions/hcmus-ctf/2020/rounds/warmup"
+            }
+          ],
+          "year": 2020
+        },
+        {
+          "divisions": [],
+          "name": "HCMUS-CTF 2021",
+          "path": "competitions/hcmus-ctf/2021",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "final",
+              "name": "Final",
+              "path": "competitions/hcmus-ctf/2021/rounds/final"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "qualification",
+              "name": "Qualification",
+              "path": "competitions/hcmus-ctf/2021/rounds/qualification"
+            }
+          ],
+          "year": 2021
+        },
+        {
+          "divisions": [],
+          "name": "HCMUS-CTF 2022",
+          "path": "competitions/hcmus-ctf/2022",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "final",
+              "name": "Final",
+              "path": "competitions/hcmus-ctf/2022/rounds/final"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "qualification",
+              "name": "Qualification",
+              "path": "competitions/hcmus-ctf/2022/rounds/qualification"
+            }
+          ],
+          "year": 2022
+        },
+        {
+          "divisions": [],
+          "name": "HCMUS-CTF 2023",
+          "path": "competitions/hcmus-ctf/2023",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "final",
+              "name": "Final",
+              "path": "competitions/hcmus-ctf/2023/rounds/final"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "qualification",
+              "name": "Qualification",
+              "path": "competitions/hcmus-ctf/2023/rounds/qualification"
+            }
+          ],
+          "year": 2023
+        },
+        {
+          "divisions": [],
+          "name": "HCMUS-CTF 2024",
+          "path": "competitions/hcmus-ctf/2024",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "final",
+              "name": "Final",
+              "path": "competitions/hcmus-ctf/2024/rounds/final"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "qualification",
+              "name": "Qualification",
+              "path": "competitions/hcmus-ctf/2024/rounds/qualification"
+            }
+          ],
+          "year": 2024
+        },
+        {
+          "divisions": [],
+          "name": "HCMUS-CTF 2025",
+          "path": "competitions/hcmus-ctf/2025",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "final",
+              "name": "Final",
+              "path": "competitions/hcmus-ctf/2025/rounds/final"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "qualification",
+              "name": "Qualification",
+              "path": "competitions/hcmus-ctf/2025/rounds/qualification"
+            }
+          ],
+          "year": 2025
+        },
+        {
+          "divisions": [],
+          "name": "HCMUS-CTF 2026",
+          "path": "competitions/hcmus-ctf/2026",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "final",
+              "name": "Final",
+              "path": "competitions/hcmus-ctf/2026/rounds/final"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "qualification",
+              "name": "Qualification",
+              "path": "competitions/hcmus-ctf/2026/rounds/qualification"
+            }
+          ],
+          "year": 2026
+        }
+      ],
+      "id": "hcmus-ctf",
+      "name": "HCMUS-CTF",
+      "path": "competitions/hcmus-ctf"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "ISITDTU CTF 2018",
+          "path": "competitions/isitdtu-ctf/2018",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "final",
+              "name": "Final",
+              "path": "competitions/isitdtu-ctf/2018/rounds/final"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "qualification",
+              "name": "Qualification",
+              "path": "competitions/isitdtu-ctf/2018/rounds/qualification"
+            }
+          ],
+          "year": 2018
+        },
+        {
+          "divisions": [],
+          "name": "ISITDTU CTF 2019",
+          "path": "competitions/isitdtu-ctf/2019",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "final",
+              "name": "Final",
+              "path": "competitions/isitdtu-ctf/2019/rounds/final"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "qualification",
+              "name": "Qualification",
+              "path": "competitions/isitdtu-ctf/2019/rounds/qualification"
+            }
+          ],
+          "year": 2019
+        },
+        {
+          "divisions": [],
+          "name": "ISITDTU CTF 2020",
+          "path": "competitions/isitdtu-ctf/2020",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "final",
+              "name": "Final",
+              "path": "competitions/isitdtu-ctf/2020/rounds/final"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "qualification",
+              "name": "Qualification",
+              "path": "competitions/isitdtu-ctf/2020/rounds/qualification"
+            }
+          ],
+          "year": 2020
+        },
+        {
+          "divisions": [],
+          "name": "ISITDTU CTF 2021",
+          "path": "competitions/isitdtu-ctf/2021",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "final",
+              "name": "Final",
+              "path": "competitions/isitdtu-ctf/2021/rounds/final"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "qualification",
+              "name": "Qualification",
+              "path": "competitions/isitdtu-ctf/2021/rounds/qualification"
+            }
+          ],
+          "year": 2021
+        },
+        {
+          "divisions": [],
+          "name": "ISITDTU CTF 2022",
+          "path": "competitions/isitdtu-ctf/2022",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "final",
+              "name": "Final",
+              "path": "competitions/isitdtu-ctf/2022/rounds/final"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "qualification",
+              "name": "Qualification",
+              "path": "competitions/isitdtu-ctf/2022/rounds/qualification"
+            }
+          ],
+          "year": 2022
+        },
+        {
+          "divisions": [],
+          "name": "ISITDTU CTF 2023",
+          "path": "competitions/isitdtu-ctf/2023",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "final",
+              "name": "Final",
+              "path": "competitions/isitdtu-ctf/2023/rounds/final"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "qualification",
+              "name": "Qualification",
+              "path": "competitions/isitdtu-ctf/2023/rounds/qualification"
+            }
+          ],
+          "year": 2023
+        },
+        {
+          "divisions": [],
+          "name": "ISITDTU CTF 2024",
+          "path": "competitions/isitdtu-ctf/2024",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "final",
+              "name": "Final",
+              "path": "competitions/isitdtu-ctf/2024/rounds/final"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "qualification",
+              "name": "Qualification",
+              "path": "competitions/isitdtu-ctf/2024/rounds/qualification"
+            }
+          ],
+          "year": 2024
+        }
+      ],
+      "id": "isitdtu-ctf",
+      "name": "ISITDTU CTF",
+      "path": "competitions/isitdtu-ctf"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "PTIT CTF 2025",
+          "path": "competitions/ptit-ctf/2025",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "final",
+              "name": "Final",
+              "path": "competitions/ptit-ctf/2025/rounds/final"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "preliminary",
+              "name": "Preliminary",
+              "path": "competitions/ptit-ctf/2025/rounds/preliminary"
+            }
+          ],
+          "year": 2025
+        },
+        {
+          "divisions": [],
+          "name": "PTIT CTF 2026",
+          "path": "competitions/ptit-ctf/2026",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "final",
+              "name": "Final",
+              "path": "competitions/ptit-ctf/2026/rounds/final"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "preliminary",
+              "name": "Preliminary",
+              "path": "competitions/ptit-ctf/2026/rounds/preliminary"
+            }
+          ],
+          "year": 2026
+        }
+      ],
+      "id": "ptit-ctf",
+      "name": "PTIT CTF",
+      "path": "competitions/ptit-ctf"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "Sinh viên với An toàn thông tin ASEAN 2023",
+          "path": "competitions/svattt/2023",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "final",
+              "name": "Final",
+              "path": "competitions/svattt/2023/rounds/final"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "preliminary",
+              "name": "Preliminary",
+              "path": "competitions/svattt/2023/rounds/preliminary"
+            }
+          ],
+          "year": 2023
+        },
+        {
+          "divisions": [
+            {
+              "id": "bang-a",
+              "name": "Bảng A"
+            },
+            {
+              "id": "bang-b",
+              "name": "Bảng B"
+            }
+          ],
+          "name": "Sinh viên với An toàn thông tin ASEAN 2024",
+          "path": "competitions/svattt/2024",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": "bang-a",
+              "id": "final",
+              "name": "Final",
+              "path": "competitions/svattt/2024/divisions/bang-a/rounds/final"
+            },
+            {
+              "challenges": [],
+              "division_id": "bang-b",
+              "id": "final",
+              "name": "Final",
+              "path": "competitions/svattt/2024/divisions/bang-b/rounds/final"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "preliminary",
+              "name": "Preliminary",
+              "path": "competitions/svattt/2024/rounds/preliminary"
+            }
+          ],
+          "year": 2024
+        }
+      ],
+      "id": "svattt",
+      "name": "Sinh viên với An toàn thông tin",
+      "path": "competitions/svattt"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "WhiteHat Contest 10",
+          "path": "competitions/whitehat-contest/2015",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "WhiteHat Contest 10",
+              "path": "competitions/whitehat-contest/2015/rounds/main"
+            }
+          ],
+          "year": 2015
+        },
+        {
+          "divisions": [],
+          "name": "WhiteHat Contest 2016",
+          "path": "competitions/whitehat-contest/2016",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "contest-11",
+              "name": "WhiteHat Contest 11",
+              "path": "competitions/whitehat-contest/2016/rounds/contest-11"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "contest-12",
+              "name": "WhiteHat Contest 12",
+              "path": "competitions/whitehat-contest/2016/rounds/contest-12"
+            }
+          ],
+          "year": 2016
+        },
+        {
+          "divisions": [],
+          "name": "WhiteHat Contest 13",
+          "path": "competitions/whitehat-contest/2017",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "WhiteHat Contest 13",
+              "path": "competitions/whitehat-contest/2017/rounds/main"
+            }
+          ],
+          "year": 2017
+        }
+      ],
+      "id": "whitehat-contest",
+      "name": "WhiteHat Contest",
+      "path": "competitions/whitehat-contest"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "WhiteHat Grand Prix 2015",
+          "path": "competitions/whitehat-grand-prix/2015",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "final",
+              "name": "Final Round",
+              "path": "competitions/whitehat-grand-prix/2015/rounds/final"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "qualification",
+              "name": "Qualification Round",
+              "path": "competitions/whitehat-grand-prix/2015/rounds/qualification"
+            }
+          ],
+          "year": 2015
+        },
+        {
+          "divisions": [],
+          "name": "WhiteHat Grand Prix 2016",
+          "path": "competitions/whitehat-grand-prix/2016",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "WhiteHat Grand Prix 2016",
+              "path": "competitions/whitehat-grand-prix/2016/rounds/main"
+            }
+          ],
+          "year": 2016
+        },
+        {
+          "divisions": [],
+          "name": "WhiteHat Grand Prix 2017",
+          "path": "competitions/whitehat-grand-prix/2017",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "WhiteHat Grand Prix 2017",
+              "path": "competitions/whitehat-grand-prix/2017/rounds/main"
+            }
+          ],
+          "year": 2017
+        },
+        {
+          "divisions": [],
+          "name": "WhiteHat Grand Prix 2018",
+          "path": "competitions/whitehat-grand-prix/2018",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "final",
+              "name": "Final Round",
+              "path": "competitions/whitehat-grand-prix/2018/rounds/final"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "qualification",
+              "name": "Qualification Round",
+              "path": "competitions/whitehat-grand-prix/2018/rounds/qualification"
+            }
+          ],
+          "year": 2018
+        },
+        {
+          "divisions": [],
+          "name": "WhiteHat Grand Prix 06",
+          "path": "competitions/whitehat-grand-prix/2020",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "final",
+              "name": "Final Round",
+              "path": "competitions/whitehat-grand-prix/2020/rounds/final"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "qualification",
+              "name": "Qualification Round",
+              "path": "competitions/whitehat-grand-prix/2020/rounds/qualification"
+            }
+          ],
+          "year": 2020
+        }
+      ],
+      "id": "whitehat-grand-prix",
+      "name": "WhiteHat Grand Prix",
+      "path": "competitions/whitehat-grand-prix"
+    }
+  ],
   "schema_version": "1.0"
 }
