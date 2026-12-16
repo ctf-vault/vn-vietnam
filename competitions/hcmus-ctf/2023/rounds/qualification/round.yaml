@@ -13,12 +13,16 @@ dates:
   start: '2023-05-06'
   end: '2023-05-07'
 statistics:
-  challenge_count: null
+  challenge_count: 13
   participant_count: null
 references:
 - title: HCMUS CTF 2023 Qualifications — CTFtime
   url: https://ctftime.org/event/1944
   type: third_party_archive
   accessed: '2026-12-13'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/HCMUS/2023/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
 verification: corroborated
-notes: Online jeopardy qualifier; CTFtime records 92 teams.
+notes: Online jeopardy qualifier; CTFtime records 27 teams and 13 archived challenges were imported from the sajjadium/ctf-archives snapshot.

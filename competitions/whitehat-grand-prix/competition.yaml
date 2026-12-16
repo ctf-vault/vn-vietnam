@@ -24,4 +24,8 @@ references:
   url: https://grandprix.whitehatvn.com/
   type: official_website
   accessed: '2026-12-13'
-notes: CTFtime lists the 2020 edition as WhiteHat Grand Prix 06, consistent with annual editions beginning in 2015; the 2015 edition is the earliest recorded here. No 2019 edition is documented on CTFtime, and none is inferred.
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/WhiteHat
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: CTFtime lists the 2020 edition as WhiteHat Grand Prix 06, consistent with annual editions beginning in 2015; the 2015 edition is the earliest recorded here. No 2019 edition is documented on CTFtime, and none is inferred. Qualification challenge materials are archived for 2018 and 2020 (5 challenges); the duplicate "whitehat" record was merged into this competition.

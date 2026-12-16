@@ -3,8 +3,8 @@ id: qualification
 competition_id: whitehat-grand-prix
 edition_year: 2020
 division_id: null
-name: Qualification Round
-original_name: null
+name: Qualifiers
+original_name: 2020 Quals
 sequence: 1
 type: qualification
 delivery: online
@@ -13,12 +13,16 @@ dates:
   start: '2020-01-04'
   end: '2020-01-05'
 statistics:
-  challenge_count: null
-  participant_count: null
+  challenge_count: 2
+  participant_count: 108
 references:
 - title: WhiteHat Grand Prix 06 – Quals — CTFtime
   url: https://ctftime.org/event/942
   type: third_party_archive
   accessed: '2026-12-13'
-verification: corroborated
-notes: null
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/WhiteHat/2020/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+verification: verified
+notes: Archived challenge materials (2 challenges) imported from sajjadium/ctf-archives.

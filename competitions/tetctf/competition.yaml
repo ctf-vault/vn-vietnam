@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: tetctf
+name: TetCTF
+country: VN
+organizer:
+  name: TetCTF
+  website: null
+website: https://ctf.hackemall.live/
+description: TetCTF is a capture-the-flag competition organised by TetCTF. The archive contains 5 edition(s), from 2020 to 2024.
+metadata:
+  established_year: 2020
+  recurring: true
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/290/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 955
+  url: https://ctftime.org/event/955/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1213
+  url: https://ctftime.org/event/1213/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1540
+  url: https://ctftime.org/event/1540/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1842
+  url: https://ctftime.org/event/1842/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2212
+  url: https://ctftime.org/event/2212/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/TetCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

@@ -1,0 +1,34 @@
+schema_version: '1.0'
+id: wannagame-championship
+name: WannaGameChampionship
+country: VN
+organizer:
+  name: Wanna.One
+  website: https://uithacking.club/
+website: https://ctf.cnsc.com.vn/
+description: WannaGameChampionship is a capture-the-flag competition organised by Wanna.One. The archive contains 2 edition(s), from 2023 to 2025.
+metadata:
+  established_year: 2023
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/1000/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2146
+  url: https://ctftime.org/event/2146/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2898
+  url: https://ctftime.org/event/2898/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/WannaGameChampionship
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

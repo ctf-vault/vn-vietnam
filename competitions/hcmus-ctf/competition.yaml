@@ -35,4 +35,8 @@ references:
   url: https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&id=17442
   type: organizer_announcement
   accessed: '2026-12-13'
-notes: Editions from 2020 through 2026 were verified. Award boards have varied by edition and are recorded in edition notes rather than modeled as divisions. Challenge materials have not been imported.
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/HCMUS
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Editions from 2020 through 2026 were verified. Award boards have varied by edition and are recorded in edition notes rather than modeled as divisions. Challenge materials are archived for the 2023 qualification (13 challenges); the duplicate "hcmus" record was merged into this competition.

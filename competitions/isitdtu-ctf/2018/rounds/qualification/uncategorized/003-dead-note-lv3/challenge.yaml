@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: isitdtu-ctf-2018-qualification-uncategorized-003
+name: dead_note_lv3
+slug: 003-dead-note-lv3
+original_name: dead_note_lv3
+competition_id: isitdtu-ctf
+edition_year: 2018
+division_id: null
+round_id: qualification
+category: uncategorized
+original_category: null
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/sajjadium/ctf-archives
+  commit: 5bc289a4df1304c05effa7dfe63635511b2f5afb
+  original_path: ctfs/ISITDTU/2018/Quals/dead_note_lv3
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: main
+competition_id: wannagame-championship
+edition_year: 2023
+division_id: null
+name: Main
+original_name: '2023'
+sequence: 1
+type: other
+delivery: online
+description: null
+dates:
+  start: '2023-12-02'
+  end: '2023-12-04'
+statistics:
+  challenge_count: 20
+  participant_count: 21
+references:
+- title: CTFtime event 2146
+  url: https://ctftime.org/event/2146/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/WannaGameChampionship/2023
+  type: third_party_archive
+  accessed: '2026-12-05'
+verification: verified
+notes: null

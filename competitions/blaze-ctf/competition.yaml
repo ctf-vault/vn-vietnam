@@ -1,0 +1,34 @@
+schema_version: '1.0'
+id: blaze-ctf
+name: Blaze
+country: VN
+organizer:
+  name: HackersWhoBlaze
+  website: http://420blaze.in/
+website: https://ctf.420blaze.in/
+description: Blaze is a capture-the-flag competition organised by HackersWhoBlaze. The archive contains 2 edition(s), from 2018 to 2019.
+metadata:
+  established_year: 2018
+  recurring: true
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/129/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 591
+  url: https://ctftime.org/event/591/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 790
+  url: https://ctftime.org/event/790/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Blaze
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

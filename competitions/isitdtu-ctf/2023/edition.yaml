@@ -9,7 +9,7 @@ dates:
   start: '2023-10-14'
   end: '2023-12-10'
 statistics:
-  participant_count: null
+  participant_count: 45
   challenge_count: null
 references:
 - title: ISITDTU CTF 2023 Quals — CTFtime
@@ -20,5 +20,9 @@ references:
   url: https://ctftime.org/event/2090
   type: third_party_archive
   accessed: '2026-12-13'
-challenge_materials_imported: false
-notes: null
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/ISITDTU/2023/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: Qualification challenge materials (26 challenges) are archived; the final has no archived materials.

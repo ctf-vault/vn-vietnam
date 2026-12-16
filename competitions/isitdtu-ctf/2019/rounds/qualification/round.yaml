@@ -3,8 +3,8 @@ id: qualification
 competition_id: isitdtu-ctf
 edition_year: 2019
 division_id: null
-name: Qualification
-original_name: null
+name: Qualifiers
+original_name: 2019 Quals
 sequence: 1
 type: qualification
 delivery: online
@@ -13,12 +13,16 @@ dates:
   start: '2019-06-29'
   end: '2019-06-30'
 statistics:
-  challenge_count: null
-  participant_count: null
+  challenge_count: 5
+  participant_count: 145
 references:
 - title: ISITDTU CTF 2019 Quals — CTFtime
   url: https://ctftime.org/event/803
   type: third_party_archive
   accessed: '2026-12-13'
-verification: corroborated
-notes: null
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/ISITDTU/2019/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+verification: verified
+notes: Archived challenge materials (5 challenges) imported from sajjadium/ctf-archives.

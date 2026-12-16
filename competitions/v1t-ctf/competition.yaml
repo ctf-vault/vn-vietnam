@@ -1,0 +1,34 @@
+schema_version: '1.0'
+id: v1t-ctf
+name: V1T
+country: VN
+organizer:
+  name: R4wr
+  website: null
+website: https://ctf.v1t.site/
+description: V1T is a capture-the-flag competition organised by R4wr. The archive contains 2 edition(s), from 2025 to 2026.
+metadata:
+  established_year: 2025
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/1403/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2920
+  url: https://ctftime.org/event/2920/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3249
+  url: https://ctftime.org/event/3249/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/V1T
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

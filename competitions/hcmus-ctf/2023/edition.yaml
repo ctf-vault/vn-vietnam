@@ -24,5 +24,9 @@ references:
   url: https://tuyensinh.uit.edu.vn/uit-tiep-tuc-khang-dinh-vi-voi-lan-thu-3-thong-tri-cuoc-thi-attt-hcmus-ctf
   type: organizer_announcement
   accessed: '2026-12-13'
-challenge_materials_imported: false
-notes: The qualifier ran 6–7 May 2023; the final was held on 21 May 2023. The official announcement lists only Bảng mở rộng and Bảng HCMUS. UIT teams República de Ricon, TacoCat and Green Onions swept the Bảng mở rộng podium.
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/HCMUS/2023
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: The qualifier ran 6–7 May 2023; the final was held on 21 May 2023. The official announcement lists only Bảng mở rộng and Bảng HCMUS. UIT teams República de Ricon, TacoCat and Green Onions swept the Bảng mở rộng podium. The 13 qualification challenges are archived; the final has no archived materials.

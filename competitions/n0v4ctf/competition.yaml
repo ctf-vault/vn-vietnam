@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: n0v4ctf
+name: N0v4CTF
+country: VN
+organizer:
+  name: NovaRun
+  website: null
+website: https://n0v4ctf.devs.surf/
+description: N0v4CTF is a capture-the-flag competition organised by NovaRun. The archive contains 1 edition(s), from 2026 to 2026.
+metadata:
+  established_year: 2026
+  recurring: false
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/1771/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3512
+  url: https://ctftime.org/event/3512/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/N0v4CTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

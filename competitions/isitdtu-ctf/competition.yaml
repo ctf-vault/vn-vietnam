@@ -28,4 +28,9 @@ references:
   url: https://duytan.edu.vn/news/NewsDetail.aspx?id=4279&pid=2064&lang=en-US
   type: organizer_announcement
   accessed: '2026-12-13'
-notes: CTFtime documents editions from 2018 through 2024. The 2024 final used an attack-defense format; earlier finals are listed as jeopardy on CTFtime. No edition after 2024 was found in the cited sources at access time.
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/ISITDTU
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: |-
+  CTFtime documents editions from 2018 through 2024. The 2024 final used an attack-defense format; earlier finals are listed as jeopardy on CTFtime. No edition after 2024 was found in the cited sources at access time. Qualification challenge materials for 2018, 2019 and 2021–2024 (84 challenges) are archived; the duplicate "isitdtu" record was merged into this competition.

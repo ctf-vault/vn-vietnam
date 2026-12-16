@@ -3,8 +3,8 @@ id: qualification
 competition_id: isitdtu-ctf
 edition_year: 2024
 division_id: null
-name: Qualification
-original_name: null
+name: Qualifiers
+original_name: 2024 Quals
 sequence: 1
 type: qualification
 delivery: online
@@ -13,12 +13,16 @@ dates:
   start: '2024-10-26'
   end: '2024-10-27'
 statistics:
-  challenge_count: null
-  participant_count: null
+  challenge_count: 25
+  participant_count: 81
 references:
 - title: ISITDTU CTF 2024 Quals — CTFtime
   url: https://ctftime.org/event/2456
   type: third_party_archive
   accessed: '2026-12-13'
-verification: corroborated
-notes: null
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/ISITDTU/2024/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+verification: verified
+notes: Archived challenge materials (25 challenges) imported from sajjadium/ctf-archives.

@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: tetctf-2022
+competition_id: tetctf
+year: 2022
+name: TetCTF 2022
+status: completed
+verification: verified
+dates:
+  start: '2022-01-01'
+  end: '2022-01-02'
+statistics:
+  participant_count: 82
+  challenge_count: null
+references:
+- title: CTFtime event 1540
+  url: https://ctftime.org/event/1540/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/TetCTF/2022
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

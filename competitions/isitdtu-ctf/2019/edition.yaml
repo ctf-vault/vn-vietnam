@@ -9,7 +9,7 @@ dates:
   start: '2019-06-29'
   end: '2019-08-11'
 statistics:
-  participant_count: null
+  participant_count: 145
   challenge_count: null
 references:
 - title: ISITDTU CTF 2019 Quals — CTFtime
@@ -20,5 +20,9 @@ references:
   url: https://ctftime.org/event/804
   type: third_party_archive
   accessed: '2026-12-13'
-challenge_materials_imported: false
-notes: null
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/ISITDTU/2019/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: Qualification challenge materials (5 challenges) are archived; the final has no archived materials.

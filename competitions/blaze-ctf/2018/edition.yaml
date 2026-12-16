@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: blaze-ctf-2018
+competition_id: blaze-ctf
+year: 2018
+name: Blaze 2018
+status: completed
+verification: verified
+dates:
+  start: '2018-04-20'
+  end: '2018-04-25'
+statistics:
+  participant_count: 72
+  challenge_count: null
+references:
+- title: CTFtime event 591
+  url: https://ctftime.org/event/591/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Blaze/2018
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
