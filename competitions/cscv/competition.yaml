@@ -1,6 +1,6 @@
 schema_version: '1.0'
 id: cscv
-name: Cuộc thi Sinh viên An ninh mạng
+name: Cuộc thi Sinh viên An ninh mạng (CSCV)
 country: VN
 organizer:
   name: National Cyber Security Association (NCA)
