@@ -1,9 +1,9 @@
 schema_version: '1.0'
-id: meepwn-2018-qualification-uncategorized-003
-name: One_Shot
-slug: 003-one-shot
-original_name: One_Shot
-competition_id: meepwn
+id: meepwn-ctf-2018-qualification-uncategorized-001
+name: Coin
+slug: 001-coin
+original_name: Coin
+competition_id: meepwn-ctf
 edition_year: 2018
 division_id: null
 round_id: qualification
@@ -21,7 +21,7 @@ provenance:
   source_type: git
   repository: https://github.com/sajjadium/ctf-archives
   commit: 5bc289a4df1304c05effa7dfe63635511b2f5afb
-  original_path: ctfs/MeePwn/2018/Quals/One_Shot
+  original_path: ctfs/MeePwn/2018/Quals/Coin
 preservation:
   path: original/
   original_structure: true

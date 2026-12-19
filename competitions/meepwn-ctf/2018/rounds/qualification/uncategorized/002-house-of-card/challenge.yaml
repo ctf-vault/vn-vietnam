@@ -1,9 +1,9 @@
 schema_version: '1.0'
-id: meepwn-2018-qualification-uncategorized-002
+id: meepwn-ctf-2018-qualification-uncategorized-002
 name: House_Of_Card
 slug: 002-house-of-card
 original_name: House_Of_Card
-competition_id: meepwn
+competition_id: meepwn-ctf
 edition_year: 2018
 division_id: null
 round_id: qualification

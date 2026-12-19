@@ -1,6 +1,6 @@
 schema_version: '1.0'
-id: meepwn-2018
-competition_id: meepwn
+id: meepwn-ctf-2018
+competition_id: meepwn-ctf
 year: 2018
 name: MeePwn 2018
 status: completed

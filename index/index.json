@@ -384,21 +384,21 @@
             }
           ],
           "name": "Cuộc thi Sinh viên An ninh mạng 2025",
-          "path": "competitions/cscv-ctf/2025",
+          "path": "competitions/cscv/2025",
           "rounds": [
             {
               "challenges": [],
               "division_id": "bang-a",
               "id": "final",
               "name": "Final",
-              "path": "competitions/cscv-ctf/2025/divisions/bang-a/rounds/final"
+              "path": "competitions/cscv/2025/divisions/bang-a/rounds/final"
             },
             {
               "challenges": [],
               "division_id": "bang-b",
               "id": "final",
               "name": "Final",
-              "path": "competitions/cscv-ctf/2025/divisions/bang-b/rounds/final"
+              "path": "competitions/cscv/2025/divisions/bang-b/rounds/final"
             }
           ],
           "year": 2025
@@ -415,29 +415,29 @@
             }
           ],
           "name": "Cuộc thi Sinh viên An ninh mạng 2026",
-          "path": "competitions/cscv-ctf/2026",
+          "path": "competitions/cscv/2026",
           "rounds": [
             {
               "challenges": [],
               "division_id": "bang-a",
               "id": "final",
               "name": "Final",
-              "path": "competitions/cscv-ctf/2026/divisions/bang-a/rounds/final"
+              "path": "competitions/cscv/2026/divisions/bang-a/rounds/final"
             },
             {
               "challenges": [],
               "division_id": "bang-b",
               "id": "final",
               "name": "Final",
-              "path": "competitions/cscv-ctf/2026/divisions/bang-b/rounds/final"
+              "path": "competitions/cscv/2026/divisions/bang-b/rounds/final"
             }
           ],
           "year": 2026
         }
       ],
-      "id": "cscv-ctf",
+      "id": "cscv",
       "name": "Cuộc thi Sinh viên An ninh mạng",
-      "path": "competitions/cscv-ctf"
+      "path": "competitions/cscv"
     },
     {
       "editions": [
@@ -2248,21 +2248,21 @@
         {
           "divisions": [],
           "name": "Sinh viên với An toàn thông tin ASEAN 2023",
-          "path": "competitions/svattt-ctf/2023",
+          "path": "competitions/svattt/2023",
           "rounds": [
             {
               "challenges": [],
               "division_id": null,
               "id": "final",
               "name": "Final",
-              "path": "competitions/svattt-ctf/2023/rounds/final"
+              "path": "competitions/svattt/2023/rounds/final"
             },
             {
               "challenges": [],
               "division_id": null,
               "id": "preliminary",
               "name": "Preliminary",
-              "path": "competitions/svattt-ctf/2023/rounds/preliminary"
+              "path": "competitions/svattt/2023/rounds/preliminary"
             }
           ],
           "year": 2023
@@ -2279,29 +2279,29 @@
             }
           ],
           "name": "Sinh viên với An toàn thông tin ASEAN 2024",
-          "path": "competitions/svattt-ctf/2024",
+          "path": "competitions/svattt/2024",
           "rounds": [
             {
               "challenges": [],
               "division_id": "bang-a",
               "id": "final",
               "name": "Final",
-              "path": "competitions/svattt-ctf/2024/divisions/bang-a/rounds/final"
+              "path": "competitions/svattt/2024/divisions/bang-a/rounds/final"
             },
             {
               "challenges": [],
               "division_id": "bang-b",
               "id": "final",
               "name": "Final",
-              "path": "competitions/svattt-ctf/2024/divisions/bang-b/rounds/final"
+              "path": "competitions/svattt/2024/divisions/bang-b/rounds/final"
             }
           ],
           "year": 2024
         }
       ],
-      "id": "svattt-ctf",
+      "id": "svattt",
       "name": "Sinh viên với An toàn thông tin",
-      "path": "competitions/svattt-ctf"
+      "path": "competitions/svattt"
     },
     {
       "editions": [
@@ -3437,155 +3437,155 @@
         {
           "divisions": [],
           "name": "WannaGameChampionship 2023",
-          "path": "competitions/wannagame-championship-ctf/2023",
+          "path": "competitions/wannagame-championship/2023",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "blockchain",
-                  "id": "wannagame-championship-ctf-2023-main-blockchain-001",
+                  "id": "wannagame-championship-2023-main-blockchain-001",
                   "name": "Advance_Vault",
-                  "path": "competitions/wannagame-championship-ctf/2023/rounds/main/blockchain/001-advance-vault",
+                  "path": "competitions/wannagame-championship/2023/rounds/main/blockchain/001-advance-vault",
                   "slug": "001-advance-vault"
                 },
                 {
                   "category": "blockchain",
-                  "id": "wannagame-championship-ctf-2023-main-blockchain-002",
+                  "id": "wannagame-championship-2023-main-blockchain-002",
                   "name": "Basic_Vault",
-                  "path": "competitions/wannagame-championship-ctf/2023/rounds/main/blockchain/002-basic-vault",
+                  "path": "competitions/wannagame-championship/2023/rounds/main/blockchain/002-basic-vault",
                   "slug": "002-basic-vault"
                 },
                 {
                   "category": "blockchain",
-                  "id": "wannagame-championship-ctf-2023-main-blockchain-003",
+                  "id": "wannagame-championship-2023-main-blockchain-003",
                   "name": "True_Random",
-                  "path": "competitions/wannagame-championship-ctf/2023/rounds/main/blockchain/003-true-random",
+                  "path": "competitions/wannagame-championship/2023/rounds/main/blockchain/003-true-random",
                   "slug": "003-true-random"
                 },
                 {
                   "category": "crypto",
-                  "id": "wannagame-championship-ctf-2023-main-crypto-001",
+                  "id": "wannagame-championship-2023-main-crypto-001",
                   "name": "Among_SUS",
-                  "path": "competitions/wannagame-championship-ctf/2023/rounds/main/crypto/001-among-sus",
+                  "path": "competitions/wannagame-championship/2023/rounds/main/crypto/001-among-sus",
                   "slug": "001-among-sus"
                 },
                 {
                   "category": "crypto",
-                  "id": "wannagame-championship-ctf-2023-main-crypto-002",
+                  "id": "wannagame-championship-2023-main-crypto-002",
                   "name": "Council_of_Sheep",
-                  "path": "competitions/wannagame-championship-ctf/2023/rounds/main/crypto/002-council-of-sheep",
+                  "path": "competitions/wannagame-championship/2023/rounds/main/crypto/002-council-of-sheep",
                   "slug": "002-council-of-sheep"
                 },
                 {
                   "category": "crypto",
-                  "id": "wannagame-championship-ctf-2023-main-crypto-003",
+                  "id": "wannagame-championship-2023-main-crypto-003",
                   "name": "cossin",
-                  "path": "competitions/wannagame-championship-ctf/2023/rounds/main/crypto/003-cossin",
+                  "path": "competitions/wannagame-championship/2023/rounds/main/crypto/003-cossin",
                   "slug": "003-cossin"
                 },
                 {
                   "category": "crypto",
-                  "id": "wannagame-championship-ctf-2023-main-crypto-004",
+                  "id": "wannagame-championship-2023-main-crypto-004",
                   "name": "ezCurve",
-                  "path": "competitions/wannagame-championship-ctf/2023/rounds/main/crypto/004-ezcurve",
+                  "path": "competitions/wannagame-championship/2023/rounds/main/crypto/004-ezcurve",
                   "slug": "004-ezcurve"
                 },
                 {
                   "category": "forensics",
-                  "id": "wannagame-championship-ctf-2023-main-forensics-001",
+                  "id": "wannagame-championship-2023-main-forensics-001",
                   "name": "MemDisk",
-                  "path": "competitions/wannagame-championship-ctf/2023/rounds/main/forensics/001-memdisk",
+                  "path": "competitions/wannagame-championship/2023/rounds/main/forensics/001-memdisk",
                   "slug": "001-memdisk"
                 },
                 {
                   "category": "forensics",
-                  "id": "wannagame-championship-ctf-2023-main-forensics-002",
+                  "id": "wannagame-championship-2023-main-forensics-002",
                   "name": "St3g0",
-                  "path": "competitions/wannagame-championship-ctf/2023/rounds/main/forensics/002-st3g0",
+                  "path": "competitions/wannagame-championship/2023/rounds/main/forensics/002-st3g0",
                   "slug": "002-st3g0"
                 },
                 {
                   "category": "pwn",
-                  "id": "wannagame-championship-ctf-2023-main-pwn-001",
+                  "id": "wannagame-championship-2023-main-pwn-001",
                   "name": "Winner_Of_All_Time",
-                  "path": "competitions/wannagame-championship-ctf/2023/rounds/main/pwn/001-winner-of-all-time",
+                  "path": "competitions/wannagame-championship/2023/rounds/main/pwn/001-winner-of-all-time",
                   "slug": "001-winner-of-all-time"
                 },
                 {
                   "category": "pwn",
-                  "id": "wannagame-championship-ctf-2023-main-pwn-002",
+                  "id": "wannagame-championship-2023-main-pwn-002",
                   "name": "serendipity",
-                  "path": "competitions/wannagame-championship-ctf/2023/rounds/main/pwn/002-serendipity",
+                  "path": "competitions/wannagame-championship/2023/rounds/main/pwn/002-serendipity",
                   "slug": "002-serendipity"
                 },
                 {
                   "category": "rev",
-                  "id": "wannagame-championship-ctf-2023-main-rev-001",
+                  "id": "wannagame-championship-2023-main-rev-001",
                   "name": "Happy_Flappy",
-                  "path": "competitions/wannagame-championship-ctf/2023/rounds/main/rev/001-happy-flappy",
+                  "path": "competitions/wannagame-championship/2023/rounds/main/rev/001-happy-flappy",
                   "slug": "001-happy-flappy"
                 },
                 {
                   "category": "rev",
-                  "id": "wannagame-championship-ctf-2023-main-rev-002",
+                  "id": "wannagame-championship-2023-main-rev-002",
                   "name": "Not_S1mple",
-                  "path": "competitions/wannagame-championship-ctf/2023/rounds/main/rev/002-not-s1mple",
+                  "path": "competitions/wannagame-championship/2023/rounds/main/rev/002-not-s1mple",
                   "slug": "002-not-s1mple"
                 },
                 {
                   "category": "rev",
-                  "id": "wannagame-championship-ctf-2023-main-rev-003",
+                  "id": "wannagame-championship-2023-main-rev-003",
                   "name": "bpf",
-                  "path": "competitions/wannagame-championship-ctf/2023/rounds/main/rev/003-bpf",
+                  "path": "competitions/wannagame-championship/2023/rounds/main/rev/003-bpf",
                   "slug": "003-bpf"
                 },
                 {
                   "category": "rev",
-                  "id": "wannagame-championship-ctf-2023-main-rev-004",
+                  "id": "wannagame-championship-2023-main-rev-004",
                   "name": "warmup",
-                  "path": "competitions/wannagame-championship-ctf/2023/rounds/main/rev/004-warmup",
+                  "path": "competitions/wannagame-championship/2023/rounds/main/rev/004-warmup",
                   "slug": "004-warmup"
                 },
                 {
                   "category": "web",
-                  "id": "wannagame-championship-ctf-2023-main-web-001",
+                  "id": "wannagame-championship-2023-main-web-001",
                   "name": "Art_Galery",
-                  "path": "competitions/wannagame-championship-ctf/2023/rounds/main/web/001-art-galery",
+                  "path": "competitions/wannagame-championship/2023/rounds/main/web/001-art-galery",
                   "slug": "001-art-galery"
                 },
                 {
                   "category": "web",
-                  "id": "wannagame-championship-ctf-2023-main-web-002",
+                  "id": "wannagame-championship-2023-main-web-002",
                   "name": "Bocchi_The_RPC_Server",
-                  "path": "competitions/wannagame-championship-ctf/2023/rounds/main/web/002-bocchi-the-rpc-server",
+                  "path": "competitions/wannagame-championship/2023/rounds/main/web/002-bocchi-the-rpc-server",
                   "slug": "002-bocchi-the-rpc-server"
                 },
                 {
                   "category": "web",
-                  "id": "wannagame-championship-ctf-2023-main-web-003",
+                  "id": "wannagame-championship-2023-main-web-003",
                   "name": "Counting_Stars",
-                  "path": "competitions/wannagame-championship-ctf/2023/rounds/main/web/003-counting-stars",
+                  "path": "competitions/wannagame-championship/2023/rounds/main/web/003-counting-stars",
                   "slug": "003-counting-stars"
                 },
                 {
                   "category": "web",
-                  "id": "wannagame-championship-ctf-2023-main-web-004",
+                  "id": "wannagame-championship-2023-main-web-004",
                   "name": "Counting_Stars_2",
-                  "path": "competitions/wannagame-championship-ctf/2023/rounds/main/web/004-counting-stars-2",
+                  "path": "competitions/wannagame-championship/2023/rounds/main/web/004-counting-stars-2",
                   "slug": "004-counting-stars-2"
                 },
                 {
                   "category": "web",
-                  "id": "wannagame-championship-ctf-2023-main-web-005",
+                  "id": "wannagame-championship-2023-main-web-005",
                   "name": "Secure_App",
-                  "path": "competitions/wannagame-championship-ctf/2023/rounds/main/web/005-secure-app",
+                  "path": "competitions/wannagame-championship/2023/rounds/main/web/005-secure-app",
                   "slug": "005-secure-app"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/wannagame-championship-ctf/2023/rounds/main"
+              "path": "competitions/wannagame-championship/2023/rounds/main"
             }
           ],
           "year": 2023
@@ -3593,247 +3593,247 @@
         {
           "divisions": [],
           "name": "WannaGameChampionship 2025",
-          "path": "competitions/wannagame-championship-ctf/2025",
+          "path": "competitions/wannagame-championship/2025",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "blockchain",
-                  "id": "wannagame-championship-ctf-2025-main-blockchain-001",
+                  "id": "wannagame-championship-2025-main-blockchain-001",
                   "name": "Dragons_Hoard",
-                  "path": "competitions/wannagame-championship-ctf/2025/rounds/main/blockchain/001-dragons-hoard",
+                  "path": "competitions/wannagame-championship/2025/rounds/main/blockchain/001-dragons-hoard",
                   "slug": "001-dragons-hoard"
                 },
                 {
                   "category": "blockchain",
-                  "id": "wannagame-championship-ctf-2025-main-blockchain-002",
+                  "id": "wannagame-championship-2025-main-blockchain-002",
                   "name": "Freex",
-                  "path": "competitions/wannagame-championship-ctf/2025/rounds/main/blockchain/002-freex",
+                  "path": "competitions/wannagame-championship/2025/rounds/main/blockchain/002-freex",
                   "slug": "002-freex"
                 },
                 {
                   "category": "blockchain",
-                  "id": "wannagame-championship-ctf-2025-main-blockchain-003",
+                  "id": "wannagame-championship-2025-main-blockchain-003",
                   "name": "VIPLounge",
-                  "path": "competitions/wannagame-championship-ctf/2025/rounds/main/blockchain/003-viplounge",
+                  "path": "competitions/wannagame-championship/2025/rounds/main/blockchain/003-viplounge",
                   "slug": "003-viplounge"
                 },
                 {
                   "category": "blockchain",
-                  "id": "wannagame-championship-ctf-2025-main-blockchain-004",
+                  "id": "wannagame-championship-2025-main-blockchain-004",
                   "name": "WickedCraft",
-                  "path": "competitions/wannagame-championship-ctf/2025/rounds/main/blockchain/004-wickedcraft",
+                  "path": "competitions/wannagame-championship/2025/rounds/main/blockchain/004-wickedcraft",
                   "slug": "004-wickedcraft"
                 },
                 {
                   "category": "crypto",
-                  "id": "wannagame-championship-ctf-2025-main-crypto-001",
+                  "id": "wannagame-championship-2025-main-crypto-001",
                   "name": "Boring_Signing",
-                  "path": "competitions/wannagame-championship-ctf/2025/rounds/main/crypto/001-boring-signing",
+                  "path": "competitions/wannagame-championship/2025/rounds/main/crypto/001-boring-signing",
                   "slug": "001-boring-signing"
                 },
                 {
                   "category": "crypto",
-                  "id": "wannagame-championship-ctf-2025-main-crypto-002",
+                  "id": "wannagame-championship-2025-main-crypto-002",
                   "name": "Clair_Obscur",
-                  "path": "competitions/wannagame-championship-ctf/2025/rounds/main/crypto/002-clair-obscur",
+                  "path": "competitions/wannagame-championship/2025/rounds/main/crypto/002-clair-obscur",
                   "slug": "002-clair-obscur"
                 },
                 {
                   "category": "crypto",
-                  "id": "wannagame-championship-ctf-2025-main-crypto-003",
+                  "id": "wannagame-championship-2025-main-crypto-003",
                   "name": "Interesting_Signing",
-                  "path": "competitions/wannagame-championship-ctf/2025/rounds/main/crypto/003-interesting-signing",
+                  "path": "competitions/wannagame-championship/2025/rounds/main/crypto/003-interesting-signing",
                   "slug": "003-interesting-signing"
                 },
                 {
                   "category": "crypto",
-                  "id": "wannagame-championship-ctf-2025-main-crypto-004",
+                  "id": "wannagame-championship-2025-main-crypto-004",
                   "name": "King_Halo",
-                  "path": "competitions/wannagame-championship-ctf/2025/rounds/main/crypto/004-king-halo",
+                  "path": "competitions/wannagame-championship/2025/rounds/main/crypto/004-king-halo",
                   "slug": "004-king-halo"
                 },
                 {
                   "category": "crypto",
-                  "id": "wannagame-championship-ctf-2025-main-crypto-005",
+                  "id": "wannagame-championship-2025-main-crypto-005",
                   "name": "Linear_101",
-                  "path": "competitions/wannagame-championship-ctf/2025/rounds/main/crypto/005-linear-101",
+                  "path": "competitions/wannagame-championship/2025/rounds/main/crypto/005-linear-101",
                   "slug": "005-linear-101"
                 },
                 {
                   "category": "forensics",
-                  "id": "wannagame-championship-ctf-2025-main-forensics-001",
+                  "id": "wannagame-championship-2025-main-forensics-001",
                   "name": "Communicate",
-                  "path": "competitions/wannagame-championship-ctf/2025/rounds/main/forensics/001-communicate",
+                  "path": "competitions/wannagame-championship/2025/rounds/main/forensics/001-communicate",
                   "slug": "001-communicate"
                 },
                 {
                   "category": "forensics",
-                  "id": "wannagame-championship-ctf-2025-main-forensics-002",
+                  "id": "wannagame-championship-2025-main-forensics-002",
                   "name": "Hide_and_Seek",
-                  "path": "competitions/wannagame-championship-ctf/2025/rounds/main/forensics/002-hide-and-seek",
+                  "path": "competitions/wannagame-championship/2025/rounds/main/forensics/002-hide-and-seek",
                   "slug": "002-hide-and-seek"
                 },
                 {
                   "category": "forensics",
-                  "id": "wannagame-championship-ctf-2025-main-forensics-003",
+                  "id": "wannagame-championship-2025-main-forensics-003",
                   "name": "Where_is_the_malware",
-                  "path": "competitions/wannagame-championship-ctf/2025/rounds/main/forensics/003-where-is-the-malware",
+                  "path": "competitions/wannagame-championship/2025/rounds/main/forensics/003-where-is-the-malware",
                   "slug": "003-where-is-the-malware"
                 },
                 {
                   "category": "misc",
-                  "id": "wannagame-championship-ctf-2025-main-misc-001",
+                  "id": "wannagame-championship-2025-main-misc-001",
                   "name": "Wanderer_s_Snapshot",
-                  "path": "competitions/wannagame-championship-ctf/2025/rounds/main/misc/001-wanderer-s-snapshot",
+                  "path": "competitions/wannagame-championship/2025/rounds/main/misc/001-wanderer-s-snapshot",
                   "slug": "001-wanderer-s-snapshot"
                 },
                 {
                   "category": "pwn",
-                  "id": "wannagame-championship-ctf-2025-main-pwn-001",
+                  "id": "wannagame-championship-2025-main-pwn-001",
                   "name": "Confusius",
-                  "path": "competitions/wannagame-championship-ctf/2025/rounds/main/pwn/001-confusius",
+                  "path": "competitions/wannagame-championship/2025/rounds/main/pwn/001-confusius",
                   "slug": "001-confusius"
                 },
                 {
                   "category": "pwn",
-                  "id": "wannagame-championship-ctf-2025-main-pwn-002",
+                  "id": "wannagame-championship-2025-main-pwn-002",
                   "name": "Dejavu",
-                  "path": "competitions/wannagame-championship-ctf/2025/rounds/main/pwn/002-dejavu",
+                  "path": "competitions/wannagame-championship/2025/rounds/main/pwn/002-dejavu",
                   "slug": "002-dejavu"
                 },
                 {
                   "category": "pwn",
-                  "id": "wannagame-championship-ctf-2025-main-pwn-003",
+                  "id": "wannagame-championship-2025-main-pwn-003",
                   "name": "Hack_this_thing_please_folded_hands_loudly_crying_face",
-                  "path": "competitions/wannagame-championship-ctf/2025/rounds/main/pwn/003-hack-this-thing-please-folded-hands-loudly-crying-face",
+                  "path": "competitions/wannagame-championship/2025/rounds/main/pwn/003-hack-this-thing-please-folded-hands-loudly-crying-face",
                   "slug": "003-hack-this-thing-please-folded-hands-loudly-crying-face"
                 },
                 {
                   "category": "pwn",
-                  "id": "wannagame-championship-ctf-2025-main-pwn-004",
+                  "id": "wannagame-championship-2025-main-pwn-004",
                   "name": "OOP",
-                  "path": "competitions/wannagame-championship-ctf/2025/rounds/main/pwn/004-oop",
+                  "path": "competitions/wannagame-championship/2025/rounds/main/pwn/004-oop",
                   "slug": "004-oop"
                 },
                 {
                   "category": "pwn",
-                  "id": "wannagame-championship-ctf-2025-main-pwn-005",
+                  "id": "wannagame-championship-2025-main-pwn-005",
                   "name": "Talagrem_Server",
-                  "path": "competitions/wannagame-championship-ctf/2025/rounds/main/pwn/005-talagrem-server",
+                  "path": "competitions/wannagame-championship/2025/rounds/main/pwn/005-talagrem-server",
                   "slug": "005-talagrem-server"
                 },
                 {
                   "category": "rev",
-                  "id": "wannagame-championship-ctf-2025-main-rev-001",
+                  "id": "wannagame-championship-2025-main-rev-001",
                   "name": "Dutchman_app",
-                  "path": "competitions/wannagame-championship-ctf/2025/rounds/main/rev/001-dutchman-app",
+                  "path": "competitions/wannagame-championship/2025/rounds/main/rev/001-dutchman-app",
                   "slug": "001-dutchman-app"
                 },
                 {
                   "category": "rev",
-                  "id": "wannagame-championship-ctf-2025-main-rev-002",
+                  "id": "wannagame-championship-2025-main-rev-002",
                   "name": "Protocols",
-                  "path": "competitions/wannagame-championship-ctf/2025/rounds/main/rev/002-protocols",
+                  "path": "competitions/wannagame-championship/2025/rounds/main/rev/002-protocols",
                   "slug": "002-protocols"
                 },
                 {
                   "category": "rev",
-                  "id": "wannagame-championship-ctf-2025-main-rev-003",
+                  "id": "wannagame-championship-2025-main-rev-003",
                   "name": "Whos_luckier",
-                  "path": "competitions/wannagame-championship-ctf/2025/rounds/main/rev/003-whos-luckier",
+                  "path": "competitions/wannagame-championship/2025/rounds/main/rev/003-whos-luckier",
                   "slug": "003-whos-luckier"
                 },
                 {
                   "category": "rev",
-                  "id": "wannagame-championship-ctf-2025-main-rev-004",
+                  "id": "wannagame-championship-2025-main-rev-004",
                   "name": "checker",
-                  "path": "competitions/wannagame-championship-ctf/2025/rounds/main/rev/004-checker",
+                  "path": "competitions/wannagame-championship/2025/rounds/main/rev/004-checker",
                   "slug": "004-checker"
                 },
                 {
                   "category": "rev",
-                  "id": "wannagame-championship-ctf-2025-main-rev-005",
+                  "id": "wannagame-championship-2025-main-rev-005",
                   "name": "n0Rush",
-                  "path": "competitions/wannagame-championship-ctf/2025/rounds/main/rev/005-n0rush",
+                  "path": "competitions/wannagame-championship/2025/rounds/main/rev/005-n0rush",
                   "slug": "005-n0rush"
                 },
                 {
                   "category": "web",
-                  "id": "wannagame-championship-ctf-2025-main-web-001",
+                  "id": "wannagame-championship-2025-main-web-001",
                   "name": "NoteManager",
-                  "path": "competitions/wannagame-championship-ctf/2025/rounds/main/web/001-notemanager",
+                  "path": "competitions/wannagame-championship/2025/rounds/main/web/001-notemanager",
                   "slug": "001-notemanager"
                 },
                 {
                   "category": "web",
-                  "id": "wannagame-championship-ctf-2025-main-web-002",
+                  "id": "wannagame-championship-2025-main-web-002",
                   "name": "Note_Storage",
-                  "path": "competitions/wannagame-championship-ctf/2025/rounds/main/web/002-note-storage",
+                  "path": "competitions/wannagame-championship/2025/rounds/main/web/002-note-storage",
                   "slug": "002-note-storage"
                 },
                 {
                   "category": "web",
-                  "id": "wannagame-championship-ctf-2025-main-web-003",
+                  "id": "wannagame-championship-2025-main-web-003",
                   "name": "Pwn_the_Padoru",
-                  "path": "competitions/wannagame-championship-ctf/2025/rounds/main/web/003-pwn-the-padoru",
+                  "path": "competitions/wannagame-championship/2025/rounds/main/web/003-pwn-the-padoru",
                   "slug": "003-pwn-the-padoru"
                 },
                 {
                   "category": "web",
-                  "id": "wannagame-championship-ctf-2025-main-web-004",
+                  "id": "wannagame-championship-2025-main-web-004",
                   "name": "Pwn_the_Padoru_Revenge",
-                  "path": "competitions/wannagame-championship-ctf/2025/rounds/main/web/004-pwn-the-padoru-revenge",
+                  "path": "competitions/wannagame-championship/2025/rounds/main/web/004-pwn-the-padoru-revenge",
                   "slug": "004-pwn-the-padoru-revenge"
                 },
                 {
                   "category": "web",
-                  "id": "wannagame-championship-ctf-2025-main-web-005",
+                  "id": "wannagame-championship-2025-main-web-005",
                   "name": "SOS",
-                  "path": "competitions/wannagame-championship-ctf/2025/rounds/main/web/005-sos",
+                  "path": "competitions/wannagame-championship/2025/rounds/main/web/005-sos",
                   "slug": "005-sos"
                 },
                 {
                   "category": "web",
-                  "id": "wannagame-championship-ctf-2025-main-web-006",
+                  "id": "wannagame-championship-2025-main-web-006",
                   "name": "To_Me_The_One_Who_Loved_You",
-                  "path": "competitions/wannagame-championship-ctf/2025/rounds/main/web/006-to-me-the-one-who-loved-you",
+                  "path": "competitions/wannagame-championship/2025/rounds/main/web/006-to-me-the-one-who-loved-you",
                   "slug": "006-to-me-the-one-who-loved-you"
                 },
                 {
                   "category": "web",
-                  "id": "wannagame-championship-ctf-2025-main-web-007",
+                  "id": "wannagame-championship-2025-main-web-007",
                   "name": "Trust",
-                  "path": "competitions/wannagame-championship-ctf/2025/rounds/main/web/007-trust",
+                  "path": "competitions/wannagame-championship/2025/rounds/main/web/007-trust",
                   "slug": "007-trust"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/wannagame-championship-ctf/2025/rounds/main"
+              "path": "competitions/wannagame-championship/2025/rounds/main"
             }
           ],
           "year": 2025
         }
       ],
-      "id": "wannagame-championship-ctf",
+      "id": "wannagame-championship",
       "name": "WannaGameChampionship",
-      "path": "competitions/wannagame-championship-ctf"
+      "path": "competitions/wannagame-championship"
     },
     {
       "editions": [
         {
           "divisions": [],
           "name": "WhiteHat Contest 10",
-          "path": "competitions/whitehat-contest-ctf/2015",
+          "path": "competitions/whitehat-contest/2015",
           "rounds": [
             {
               "challenges": [],
               "division_id": null,
               "id": "main",
               "name": "WhiteHat Contest 10",
-              "path": "competitions/whitehat-contest-ctf/2015/rounds/main"
+              "path": "competitions/whitehat-contest/2015/rounds/main"
             }
           ],
           "year": 2015
@@ -3841,21 +3841,21 @@
         {
           "divisions": [],
           "name": "WhiteHat Contest 2016",
-          "path": "competitions/whitehat-contest-ctf/2016",
+          "path": "competitions/whitehat-contest/2016",
           "rounds": [
             {
               "challenges": [],
               "division_id": null,
               "id": "contest-11",
               "name": "WhiteHat Contest 11",
-              "path": "competitions/whitehat-contest-ctf/2016/rounds/contest-11"
+              "path": "competitions/whitehat-contest/2016/rounds/contest-11"
             },
             {
               "challenges": [],
               "division_id": null,
               "id": "contest-12",
               "name": "WhiteHat Contest 12",
-              "path": "competitions/whitehat-contest-ctf/2016/rounds/contest-12"
+              "path": "competitions/whitehat-contest/2016/rounds/contest-12"
             }
           ],
           "year": 2016
@@ -3863,43 +3863,43 @@
         {
           "divisions": [],
           "name": "WhiteHat Contest 13",
-          "path": "competitions/whitehat-contest-ctf/2017",
+          "path": "competitions/whitehat-contest/2017",
           "rounds": [
             {
               "challenges": [],
               "division_id": null,
               "id": "main",
               "name": "WhiteHat Contest 13",
-              "path": "competitions/whitehat-contest-ctf/2017/rounds/main"
+              "path": "competitions/whitehat-contest/2017/rounds/main"
             }
           ],
           "year": 2017
         }
       ],
-      "id": "whitehat-contest-ctf",
+      "id": "whitehat-contest",
       "name": "WhiteHat Contest",
-      "path": "competitions/whitehat-contest-ctf"
+      "path": "competitions/whitehat-contest"
     },
     {
       "editions": [
         {
           "divisions": [],
           "name": "WhiteHat Grand Prix 2015",
-          "path": "competitions/whitehat-grand-prix-ctf/2015",
+          "path": "competitions/whitehat-grand-prix/2015",
           "rounds": [
             {
               "challenges": [],
               "division_id": null,
               "id": "final",
               "name": "Final Round",
-              "path": "competitions/whitehat-grand-prix-ctf/2015/rounds/final"
+              "path": "competitions/whitehat-grand-prix/2015/rounds/final"
             },
             {
               "challenges": [],
               "division_id": null,
               "id": "qualification",
               "name": "Qualification Round",
-              "path": "competitions/whitehat-grand-prix-ctf/2015/rounds/qualification"
+              "path": "competitions/whitehat-grand-prix/2015/rounds/qualification"
             }
           ],
           "year": 2015
@@ -3907,14 +3907,14 @@
         {
           "divisions": [],
           "name": "WhiteHat Grand Prix 2016",
-          "path": "competitions/whitehat-grand-prix-ctf/2016",
+          "path": "competitions/whitehat-grand-prix/2016",
           "rounds": [
             {
               "challenges": [],
               "division_id": null,
               "id": "main",
               "name": "WhiteHat Grand Prix 2016",
-              "path": "competitions/whitehat-grand-prix-ctf/2016/rounds/main"
+              "path": "competitions/whitehat-grand-prix/2016/rounds/main"
             }
           ],
           "year": 2016
@@ -3922,14 +3922,14 @@
         {
           "divisions": [],
           "name": "WhiteHat Grand Prix 2017",
-          "path": "competitions/whitehat-grand-prix-ctf/2017",
+          "path": "competitions/whitehat-grand-prix/2017",
           "rounds": [
             {
               "challenges": [],
               "division_id": null,
               "id": "main",
               "name": "WhiteHat Grand Prix 2017",
-              "path": "competitions/whitehat-grand-prix-ctf/2017/rounds/main"
+              "path": "competitions/whitehat-grand-prix/2017/rounds/main"
             }
           ],
           "year": 2017
@@ -3937,43 +3937,43 @@
         {
           "divisions": [],
           "name": "WhiteHat Grand Prix 2018",
-          "path": "competitions/whitehat-grand-prix-ctf/2018",
+          "path": "competitions/whitehat-grand-prix/2018",
           "rounds": [
             {
               "challenges": [],
               "division_id": null,
               "id": "final",
               "name": "Final Round",
-              "path": "competitions/whitehat-grand-prix-ctf/2018/rounds/final"
+              "path": "competitions/whitehat-grand-prix/2018/rounds/final"
             },
             {
               "challenges": [
                 {
                   "category": "uncategorized",
-                  "id": "whitehat-grand-prix-ctf-2018-qualification-uncategorized-001",
+                  "id": "whitehat-grand-prix-2018-qualification-uncategorized-001",
                   "name": "pwn01",
-                  "path": "competitions/whitehat-grand-prix-ctf/2018/rounds/qualification/uncategorized/001-pwn01",
+                  "path": "competitions/whitehat-grand-prix/2018/rounds/qualification/uncategorized/001-pwn01",
                   "slug": "001-pwn01"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "whitehat-grand-prix-ctf-2018-qualification-uncategorized-002",
+                  "id": "whitehat-grand-prix-2018-qualification-uncategorized-002",
                   "name": "pwn02",
-                  "path": "competitions/whitehat-grand-prix-ctf/2018/rounds/qualification/uncategorized/002-pwn02",
+                  "path": "competitions/whitehat-grand-prix/2018/rounds/qualification/uncategorized/002-pwn02",
                   "slug": "002-pwn02"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "whitehat-grand-prix-ctf-2018-qualification-uncategorized-003",
+                  "id": "whitehat-grand-prix-2018-qualification-uncategorized-003",
                   "name": "pwn03",
-                  "path": "competitions/whitehat-grand-prix-ctf/2018/rounds/qualification/uncategorized/003-pwn03",
+                  "path": "competitions/whitehat-grand-prix/2018/rounds/qualification/uncategorized/003-pwn03",
                   "slug": "003-pwn03"
                 }
               ],
               "division_id": null,
               "id": "qualification",
               "name": "Qualifiers",
-              "path": "competitions/whitehat-grand-prix-ctf/2018/rounds/qualification"
+              "path": "competitions/whitehat-grand-prix/2018/rounds/qualification"
             }
           ],
           "year": 2018
@@ -3981,44 +3981,44 @@
         {
           "divisions": [],
           "name": "WhiteHat Grand Prix 06",
-          "path": "competitions/whitehat-grand-prix-ctf/2020",
+          "path": "competitions/whitehat-grand-prix/2020",
           "rounds": [
             {
               "challenges": [],
               "division_id": null,
               "id": "final",
               "name": "Final Round",
-              "path": "competitions/whitehat-grand-prix-ctf/2020/rounds/final"
+              "path": "competitions/whitehat-grand-prix/2020/rounds/final"
             },
             {
               "challenges": [
                 {
                   "category": "uncategorized",
-                  "id": "whitehat-grand-prix-ctf-2020-qualification-uncategorized-001",
+                  "id": "whitehat-grand-prix-2020-qualification-uncategorized-001",
                   "name": "pwn01",
-                  "path": "competitions/whitehat-grand-prix-ctf/2020/rounds/qualification/uncategorized/001-pwn01",
+                  "path": "competitions/whitehat-grand-prix/2020/rounds/qualification/uncategorized/001-pwn01",
                   "slug": "001-pwn01"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "whitehat-grand-prix-ctf-2020-qualification-uncategorized-002",
+                  "id": "whitehat-grand-prix-2020-qualification-uncategorized-002",
                   "name": "pwn02",
-                  "path": "competitions/whitehat-grand-prix-ctf/2020/rounds/qualification/uncategorized/002-pwn02",
+                  "path": "competitions/whitehat-grand-prix/2020/rounds/qualification/uncategorized/002-pwn02",
                   "slug": "002-pwn02"
                 }
               ],
               "division_id": null,
               "id": "qualification",
               "name": "Qualifiers",
-              "path": "competitions/whitehat-grand-prix-ctf/2020/rounds/qualification"
+              "path": "competitions/whitehat-grand-prix/2020/rounds/qualification"
             }
           ],
           "year": 2020
         }
       ],
-      "id": "whitehat-grand-prix-ctf",
+      "id": "whitehat-grand-prix",
       "name": "WhiteHat Grand Prix",
-      "path": "competitions/whitehat-grand-prix-ctf"
+      "path": "competitions/whitehat-grand-prix"
     }
   ],
   "schema_version": "1.0"
