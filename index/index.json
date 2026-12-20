@@ -436,7 +436,7 @@
         }
       ],
       "id": "cscv",
-      "name": "Cuộc thi Sinh viên An ninh mạng",
+      "name": "Cuộc thi Sinh viên An ninh mạng (CSCV)",
       "path": "competitions/cscv"
     },
     {
@@ -2300,7 +2300,7 @@
         }
       ],
       "id": "svattt",
-      "name": "Sinh viên với An toàn thông tin",
+      "name": "Sinh viên với An toàn thông tin (SVVATTT)",
       "path": "competitions/svattt"
     },
     {
@@ -3589,6 +3589,21 @@
             }
           ],
           "year": 2023
+        },
+        {
+          "divisions": [],
+          "name": "WannaGameChampionship 2024",
+          "path": "competitions/wannagame-championship/2024",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/wannagame-championship/2024/rounds/main"
+            }
+          ],
+          "year": 2024
         },
         {
           "divisions": [],
