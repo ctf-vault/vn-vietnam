@@ -1,0 +1,63 @@
+schema_version: "1.0"
+
+id: "hcmus-ctf-2020-warmup-programming-001"
+name: "algo-lover"
+slug: "001-algo-lover"
+original_name: "algo-lover"
+
+competition_id: "hcmus-ctf"
+edition_year: 2020
+division_id: null
+round_id: "warmup"
+
+category: "programming"
+original_category: null
+
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+
+authors:
+  - name: "phvietan"
+    team: null
+organization: null
+
+provenance:
+  archive_id: "phvietan-my-public-ctf-challs"
+  source_type: git
+  repository: "https://github.com/phvietan/My-Public-CTF-Challs"
+  commit: "79626b5ddf415dd8243fa4ef3eb957d3fa6811aa"
+  original_path: "hcmus-2020/algo-lover"
+
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+
+environment:
+  type: null
+  services: []
+  requirements: []
+
+references:
+  - title: "My-Public-CTF-Challs README"
+    url: "https://github.com/phvietan/My-Public-CTF-Challs"
+    type: official_repository
+    accessed: "2026-12-21"
+
+verification: unverified
+notes: "Imported from the challenge author repository. Round inferred as warm-up from the author README's beginner web challenges note and the participant warm-up writeups that cover the sibling author challenges; no writeup specifically names algo-lover."

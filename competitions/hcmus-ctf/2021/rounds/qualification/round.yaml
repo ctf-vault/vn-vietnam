@@ -20,5 +20,9 @@ references:
   url: https://pwnyniche.github.io/ctf/writeups/2021/05/24/hcmus-ctf.html
   type: writeup
   accessed: '2026-12-13'
+- title: HCMUS-CTF 2021 qualifier writeups
+  url: https://github.com/minhgalaxy/hcmus-ctf-qualifier-2021
+  type: writeup
+  accessed: '2026-12-21'
 verification: corroborated
-notes: 48-hour online qualifier.
+notes: 48-hour online qualifier. Participant writeup repositories label the edition a qualifier.

@@ -20,5 +20,9 @@ references:
   url: https://www.fit.hcmus.edu.vn/vn/Default.aspx?id=14421&tabid=292
   type: organizer_announcement
   accessed: '2026-12-13'
+- title: HCMUS-CTF 2022 qualification writeups
+  url: https://github.com/PSDat123/HcmusCTF-writeup
+  type: writeup
+  accessed: '2026-12-21'
 verification: corroborated
-notes: Online jeopardy qualifier.
+notes: Online jeopardy qualifier. Participant writeup repositories label the edition a qualification (Jeopardy) round.

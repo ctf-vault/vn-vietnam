@@ -20,5 +20,5 @@ references:
   url: https://pwnyniche.github.io/ctf/writeups/2021/05/24/hcmus-ctf.html
   type: writeup
   accessed: '2026-12-13'
-challenge_materials_imported: false
-notes: The qualifier ran 48 hours; the final lasted 8 hours. 68 teams and 272 contestants from 10 universities participated; Not-UIT won.
+challenge_materials_imported: true
+notes: The qualifier ran 48 hours; the final lasted 8 hours. 68 teams and 272 contestants from 10 universities participated; Not-UIT won. One qualifier challenge was imported from the challenge author repository.

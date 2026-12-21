@@ -20,5 +20,9 @@ references:
   url: https://www.fit.hcmus.edu.vn/vn/Default.aspx?id=13054&tabid=292
   type: organizer_announcement
   accessed: '2026-12-13'
+- title: HCMUS-CTF 2020 warm-up writeup
+  url: https://github.com/sufferoverflow/HCMUS-CTF/tree/master/WarmUp
+  type: writeup
+  accessed: '2026-12-21'
 verification: corroborated
-notes: Warm-up round for HCMUS students.
+notes: Warm-up round for HCMUS students. Participant writeups list the challenges under a WarmUp round directory.

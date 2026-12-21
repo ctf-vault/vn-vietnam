@@ -1,0 +1,68 @@
+schema_version: "1.0"
+
+id: "hcmus-ctf-2020-warmup-web-001"
+name: "Baby-SQL"
+slug: "001-baby-sql"
+original_name: "Baby-SQL"
+
+competition_id: "hcmus-ctf"
+edition_year: 2020
+division_id: null
+round_id: "warmup"
+
+category: "web"
+original_category: null
+
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+
+authors:
+  - name: "phvietan"
+    team: null
+organization: null
+
+provenance:
+  archive_id: "phvietan-my-public-ctf-challs"
+  source_type: git
+  repository: "https://github.com/phvietan/My-Public-CTF-Challs"
+  commit: "79626b5ddf415dd8243fa4ef3eb957d3fa6811aa"
+  original_path: "hcmus-2020/baby-sql"
+
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+
+environment:
+  type: null
+  services: []
+  requirements: []
+
+references:
+  - title: "My-Public-CTF-Challs README"
+    url: "https://github.com/phvietan/My-Public-CTF-Challs"
+    type: official_repository
+    accessed: "2026-12-21"
+
+  - title: "HCMUS-CTF 2020 warm-up writeup (Baby SQL)"
+    url: "https://github.com/sufferoverflow/HCMUS-CTF/blob/master/WarmUp/BabySQL.md"
+    type: "writeup"
+    accessed: "2026-12-21"
+
+verification: unverified
+notes: "Imported from the challenge author repository. Round assigned to warm-up from the author repository README and a participant writeup that lists the HCMUS-CTF 2020 warm-up as covering Baby-SQL, Blind-SQL, Funny-Express and other author challenges."

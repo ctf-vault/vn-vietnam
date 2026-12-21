@@ -1,0 +1,63 @@
+schema_version: "1.0"
+
+id: "hcmus-ctf-2022-qualification-misc-001"
+name: "pow"
+slug: "001-pow"
+original_name: "pow"
+
+competition_id: "hcmus-ctf"
+edition_year: 2022
+division_id: null
+round_id: "qualification"
+
+category: "misc"
+original_category: null
+
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+
+authors:
+  - name: "phvietan"
+    team: null
+organization: null
+
+provenance:
+  archive_id: "phvietan-my-public-ctf-challs"
+  source_type: git
+  repository: "https://github.com/phvietan/My-Public-CTF-Challs"
+  commit: "79626b5ddf415dd8243fa4ef3eb957d3fa6811aa"
+  original_path: "hcmus-2022/pow"
+
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+
+environment:
+  type: null
+  services: []
+  requirements: []
+
+references:
+  - title: "My-Public-CTF-Challs README"
+    url: "https://github.com/phvietan/My-Public-CTF-Challs"
+    type: official_repository
+    accessed: "2026-12-21"
+
+verification: unverified
+notes: "Imported from the challenge author repository. Round assigned to qualification by inference: the author README describes it as a proof-of-work gate behind another challenge, consistent with the online qualification rather than the final; public writeups for the May 2022 qualifier list other challenges."
