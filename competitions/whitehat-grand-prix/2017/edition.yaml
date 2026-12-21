@@ -16,5 +16,6 @@ references:
   url: https://ctftime.org/event/543
   type: third_party_archive
   accessed: '2026-12-13'
-challenge_materials_imported: false
-notes: CTFtime records a single online jeopardy event. A separate final round is not documented in the cited source.
+challenge_materials_imported: true
+notes: CTFtime records a single online jeopardy event. A separate final round is not
+  documented in the cited source.

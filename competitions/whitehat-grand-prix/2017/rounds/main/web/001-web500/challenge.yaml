@@ -1,0 +1,80 @@
+schema_version: "1.0"
+
+id: whitehat-grand-prix-2017-main-web-001
+name: Web500
+slug: 001-web500
+original_name: Web500
+
+competition_id: whitehat-grand-prix
+edition_year: 2017
+division_id: null
+round_id: main
+
+category: web
+original_category: web
+
+description: >-
+  Two-part web challenge: a Perl web application with an RCE flaw, followed by
+  a Python crypto/signature verification component.
+difficulty:
+  value: 500
+  source: organizer
+tags:
+  - rce
+  - perl
+  - python
+  - crypto
+
+authors:
+  - name: linerd
+    team: null
+  - name: everping
+    team: null
+organization: null
+
+provenance:
+  archive_id: everping-whitehat-grand-prix-2017
+  source_type: git
+  repository: https://github.com/everping/whitehat-grand-prix-2017
+  commit: bc4b2490174373d4b0d3cf7b78c727988a1fee87
+  original_path: "."
+
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+
+environment:
+  type: null
+  services: []
+  requirements: []
+
+references:
+  - title: WhiteHat Grand Prix 2017 — CTFtime
+    url: https://ctftime.org/event/543
+    type: third_party_archive
+    accessed: "2026-12-13"
+  - title: WhiteHat Grand Prix 2017 Web 500 source
+    url: https://github.com/everping/whitehat-grand-prix-2017
+    type: official_repository
+    accessed: "2026-12-19"
+
+verification: corroborated
+notes: >-
+  Challenge name is taken from the source README ("Challenge Web 500 -
+  WhiteHat Grand Prix 2017"). Difficulty value reflects the "500" label in the
+  source description. The full original directory was preserved, including the
+  problem/src_009c5f7151bd16d9565da90324d6e12ca4d84550.zip material distributed
+  to players.
