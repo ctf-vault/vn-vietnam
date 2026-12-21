@@ -20,5 +20,9 @@ references:
   url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/MeePwn/2018/Quals
   type: third_party_archive
   accessed: '2026-12-05'
+- title: My CTF Challenge (challenge author repository)
+  url: https://github.com/dinhbaouit/My-CTF-Challenge
+  type: official_repository
+  accessed: '2026-12-20'
 challenge_materials_imported: true
-notes: null
+notes: Qualification materials from sajjadium/ctf-archives plus one additional qualification challenge and one final challenge from the challenge author repository are archived.

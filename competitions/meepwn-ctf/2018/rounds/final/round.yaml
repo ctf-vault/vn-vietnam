@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: final
+competition_id: meepwn-ctf
+edition_year: 2018
+division_id: null
+name: Final
+original_name: Meepwn CTF Final
+sequence: 2
+type: final
+delivery: null
+description: null
+dates:
+  start: null
+  end: null
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: My CTF Challenge (challenge author repository)
+  url: https://github.com/dinhbaouit/My-CTF-Challenge
+  type: official_repository
+  accessed: '2026-12-20'
+verification: unverified
+notes: Round established from the challenge author's repository, which lists a 2018 MeePwn CTF Final. Dates and statistics are unknown.

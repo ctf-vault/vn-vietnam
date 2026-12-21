@@ -1,0 +1,63 @@
+schema_version: "1.0"
+
+id: "meepwn-ctf-2018-final-web-001"
+name: "New World"
+slug: "001-new-world"
+original_name: "New World"
+
+competition_id: "meepwn-ctf"
+edition_year: 2018
+division_id: null
+round_id: "final"
+
+category: "web"
+original_category: null
+
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+
+authors:
+  - name: "Doffy (0xd0ff9)"
+    team: null
+organization: null
+
+provenance:
+  archive_id: "dinhbaouit-my-ctf-challenge"
+  source_type: git
+  repository: "https://github.com/dinhbaouit/My-CTF-Challenge"
+  commit: "4534193b848e8f4d20a7346a670ccc36000ee913"
+  original_path: "2018/Meepwn-CTF-Final/New-World"
+
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+
+environment:
+  type: null
+  services: []
+  requirements: []
+
+references:
+  - title: "My CTF Challenge README"
+    url: "https://github.com/dinhbaouit/My-CTF-Challenge"
+    type: "official_repository"
+    accessed: "2026-12-20"
+
+verification: unverified
+notes: "Imported from the challenge author repository; challenge name and writeup references come from its README."
