@@ -1,0 +1,63 @@
+schema_version: "1.0"
+
+id: "wannagame-championship-2024-main-crypto-002"
+name: "Random"
+slug: "002-random"
+original_name: "Random"
+
+competition_id: "wannagame-championship"
+edition_year: 2024
+division_id: null
+round_id: "main"
+
+category: crypto
+original_category: crypto
+
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+
+authors:
+  - name: "Giapppp"
+    team: null
+organization: null
+
+provenance:
+  archive_id: "giapppp-my-ctf-challenges"
+  source_type: git
+  repository: "https://github.com/Giapppp/my-ctf-challenges"
+  commit: "32e00bf83af87d84f745f866bd858988b98d0bf4"
+  original_path: "wannagame-championship-2024/random"
+
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+
+environment:
+  type: null
+  services: []
+  requirements: []
+
+references:
+  - title: "My CTF challenges README"
+    url: "https://github.com/Giapppp/my-ctf-challenges"
+    type: official_repository
+    accessed: "2026-12-20"
+
+verification: unverified
+notes: "Imported from the challenge author repository. Author README states category Crypto, difficulty Easy and 152 solves."

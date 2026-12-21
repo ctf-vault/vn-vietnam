@@ -20,5 +20,9 @@ references:
   url: https://ctftime.org/event/2515
   type: third_party_archive
   accessed: '2026-12-19'
+- title: My CTF challenges (Giapppp)
+  url: https://github.com/Giapppp/my-ctf-challenges
+  type: official_repository
+  accessed: '2026-12-20'
 verification: corroborated
-notes: Placeholder round for an indexed edition with no archived challenge materials.
+notes: Two crypto challenges were imported from the challenge author repository.

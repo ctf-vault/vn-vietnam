@@ -16,6 +16,10 @@ references:
   url: https://ctftime.org/event/2515
   type: third_party_archive
   accessed: '2026-12-19'
-challenge_materials_imported: false
-notes: 'Edition indexed from confirmed-missing research; challenge materials not archived.
-  Evidence: CTFtime event listing; edition absent from index/index.json.'
+- title: My CTF challenges (Giapppp)
+  url: https://github.com/Giapppp/my-ctf-challenges
+  type: official_repository
+  accessed: '2026-12-20'
+challenge_materials_imported: true
+notes: 'Two crypto challenge materials with author solver scripts were imported from
+  the challenge author repository.'
