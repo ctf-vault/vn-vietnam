@@ -66,7 +66,7 @@ See [docs/data-model.md](docs/data-model.md) and [docs/naming-convention.md](doc
 3. Retain original challenge names, category labels, filenames, and source provenance in metadata where known.
 4. Do not modify upstream challenge files during archival.
 5. Record licensing, attribution, and redistribution status per challenge.
-6. Do not assume that public availability means permission to redistribute.
+6. Apply the documented license default: material with no explicit license is treated as MIT; explicit notices override it.
 7. Keep this archive independent from any platform-specific challenge format.
 
 ## Licensing and Attribution
@@ -75,7 +75,7 @@ This repository contains materials created by different authors and organization
 
 Each challenge must carry its own licensing and provenance information. Refer to [docs/licensing-policy.md](docs/licensing-policy.md) before adding or redistributing materials.
 
-No blanket license is granted for all archived challenge files by this repository.
+Material with no explicit license is classified as MIT under this archive's licensing policy; explicit license or rights notices take precedence.
 
 ## Contributing
 

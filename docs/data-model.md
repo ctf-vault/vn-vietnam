@@ -53,7 +53,7 @@ A metadata-only record should be exceptional and explicitly documented in `notes
 
 Authors are a list of `{name, team}` objects under `authors`. Record an author or team only when the source supports it. `difficulty` is `{value, source}`. `source` is `organizer`, `archive_curator`, or `unknown`. A curator-assigned score must use `archive_curator` and is not an organizer fact. Unknown difficulty is `{value: null, source: unknown}`.
 
-Provenance uses `provenance` (`archive_id`, `source_type`, `repository`, `commit`, `original_path`). Licensing uses `declared_license`, `redistribution` (`permitted`, `prohibited`, or `unknown`), `attribution_required`, `attribution`, and the optional evidence fields `copyright_holder` and `permission_reference`.
+Provenance uses `provenance` (`archive_id`, `source_type`, `repository`, `commit`, `original_path`). Licensing uses `declared_license`, `redistribution` (`permitted`, `prohibited`, or `unknown`), `attribution_required`, `attribution`, and the optional evidence fields `copyright_holder` and `permission_reference`. Under the licensing policy, a challenge with no explicit license is recorded as `declared_license: MIT` and `redistribution: permitted`; `unknown` is reserved for sources that could not be inspected.
 
 `verification` is record quality, separate from any competition or edition lifecycle `status`.
 
@@ -61,7 +61,7 @@ Provenance uses `provenance` (`archive_id`, `source_type`, `repository`, `commit
 
 An upstream repository, website, or downloadable archive that provides source material. One item matches `schemas/archive.schema.json`. The registry document `archives/repositories.yaml` matches `schemas/registry.schema.json` and holds those items under `repositories`.
 
-A registry entry is not proof that its contents may be redistributed. Its `verification` object (`status`, `last_checked`) is source-check state, not the record-quality `verification` used on competitions and challenges.
+A registry entry with no explicit license is classified as MIT and marked redistributable under the licensing policy; explicit notices override that default. Its `verification` object (`status`, `last_checked`) is source-check state, not the record-quality `verification` used on competitions and challenges.
 
 ## Candidate
 

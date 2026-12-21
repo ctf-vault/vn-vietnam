@@ -143,10 +143,14 @@
         "attribution"
       ],
       "properties": {
-        "declared_license": { "type": ["string", "null"] },
+        "declared_license": {
+          "type": ["string", "null"],
+          "description": "Use the source's stated license when present; otherwise MIT by the archive licensing-policy default."
+        },
         "copyright_holder": { "type": ["string", "null"] },
         "redistribution": {
-          "enum": ["permitted", "prohibited", "unknown"]
+          "enum": ["permitted", "prohibited", "unknown"],
+          "description": "Permitted for explicit licenses and for the MIT default; unknown only when the source could not be inspected."
         },
         "attribution_required": { "type": ["boolean", "null"] },
         "attribution": { "type": ["string", "null"] },

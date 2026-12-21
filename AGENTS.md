@@ -14,11 +14,11 @@ The repository itself is the source of truth for archived content and metadata.
 
 1. **Preserve source materials.** Copy original challenge files into the challenge's `original/` directory and preserve their internal directory structure and filenames. Move author solver scripts to `solvers/` as described in Phase D, without rewriting the remaining files.
 2. **Do not silently modify originals.** Do not rename, reformat, patch, sanitize, rebuild, or delete original challenge files. If a safety or legal concern prevents copying a file, record the omission and its reason in migration notes.
-3. **Do not invent facts.** Never guess competition dates, authors, teams, challenge names, categories, difficulty, flags, licenses, or redistribution permissions.
+3. **Do not invent facts other than the documented license default.** Never guess competition dates, authors, teams, challenge names, categories, difficulty, flags, or redistribution status. Apply the license default in Section 7 when no license is stated.
 4. **Unknown means `null` or an explicit unknown enum.** Do not use fabricated placeholders as factual metadata.
 5. **Preserve provenance.** Record the upstream repository URL, commit SHA, and original relative path on the challenge `provenance` object.
-6. **Public does not mean redistributable.** A public Git repository is not, by itself, evidence of a license or permission to republish its contents.
-7. **No blanket license assumption.** Determine licensing per challenge and preserve original license/notice files.
+6. **Unlicensed material is treated as MIT.** When a source states no license or notice, classify it as MIT under the archive policy in Section 7; record `declared_license: MIT` and `redistribution: permitted`. This is an archive classification convention, not a claim that the upstream author declared MIT.
+7. **Explicit notices override the default.** If a license, notice, or rights statement is present, use it instead of the default and preserve the notice at its applicable scope.
 8. **Keep category organization.** Every challenge directory belongs under a category directory. Use `uncategorized/` only when the source does not provide a category and there is insufficient evidence to classify it.
 9. **Do not flatten source folders.** Preserve nested directories under `original/`.
 10. **Avoid destructive operations.** Never overwrite existing archive records or challenge material without inspecting the current content and obtaining explicit user approval.
@@ -112,7 +112,7 @@ If the source repository contains multiple competitions or editions, separate th
    - Use `uncategorized/` if the category is absent or cannot be reliably determined.
 4. Propose stable IDs and paths. Check for collisions with existing records.
 5. Prepare a mapping table from source paths to proposed archive paths.
-6. Present material licensing/permission ambiguities before copying. Do not resolve them by assumption.
+6. Apply the license default in Section 7 when the source states no license. Present explicit conflicting notices or rights statements before copying.
 
 ### Phase C — Create metadata
 
@@ -132,7 +132,7 @@ Metadata requirements:
 - Store source category wording in `original_category`.
 - Store authors and teams in `authors` only when supported by source evidence.
 - Record `provenance`: upstream repository URL, commit, and original path. `source_type` is `git`, `website`, `download`, `manual`, or `unknown`.
-- Record licensing fields truthfully. `redistribution` is `permitted`, `prohibited`, or `unknown`. Use `unknown` when unclear.
+- Apply the license default in Section 7. When the source states no license, record `declared_license: MIT` and `redistribution: permitted`. Use an explicit license notice when present, and `unknown` only when the source could not be inspected.
 - Set `verification` (`unverified`, `needs_scope_review`, `corroborated`, or `verified`) separately from competition and edition lifecycle `status`.
 - Difficulty is `{value, source}`. Use `archive_curator` when a curator assigns the score. Use `{value: null, source: unknown}` when difficulty is not stated.
 - Add `references` objects (`title`, `url`, `type`, `accessed`) when useful.
@@ -154,8 +154,8 @@ Preserve the official event name when it is established. Do not replace it with 
 4. Do not include `.git/`, caches, virtual environments, editor settings, or generated build output unless the item is itself part of the challenge distribution.
 5. Do not include repository-wide tooling in every challenge.
 6. Do not omit Dockerfiles, compose files, scripts, attachments, or challenge-provided configuration merely because they are not directly executable; they may be part of the original distribution. This does not apply to solver material moved in step 3.
-7. Preserve license and notice files at the most specific applicable level. A repository-level license may not necessarily apply to every challenge; record the scope carefully.
-8. If a challenge is represented only by a link and redistribution is not established, do not copy it. Register the source in `archives/repositories.yaml` and document the reason.
+7. Preserve license and notice files at the most specific applicable level. A repository-level license may not necessarily apply to every challenge; record the scope carefully. Where no license or notice applies, the Section 7 default applies to that challenge.
+8. If a challenge is represented only by a link and its contents cannot be inspected, do not copy it. Register the source in `archives/repositories.yaml` and document the reason.
 
 When the upstream source is a Git repository, record the exact commit SHA used whenever possible. A branch name alone is not an immutable provenance reference.
 
@@ -190,7 +190,7 @@ Provide a concise migration summary containing:
 - validation performed and results;
 - questions requiring human review.
 
-Do not mark a challenge as redistributable unless permission is supported by a license or explicit authorization.
+Mark a challenge as redistributable when an explicit license permits it or when the Section 7 default applies. Do not mark it redistributable when an explicit notice prohibits redistribution.
 
 ## 5. Category normalization
 
@@ -236,15 +236,15 @@ If the resulting ID is too long or a collision occurs, use a stable, documented 
 
 Use the following values for `licensing.redistribution`:
 
-- `permitted`: an applicable license or explicit authorization permits redistribution;
+- `permitted`: an explicit license permits redistribution, or no license is stated and the archive default below applies;
 - `prohibited`: a license or rights holder explicitly prohibits redistribution;
-- `unknown`: status has not been established.
+- `unknown`: the source could not be inspected, so no determination was possible.
 
-A missing license is `unknown`, not `permitted`.
+When a challenge source has no explicit license, notice, or redistribution statement, treat it as MIT-licensed for archive purposes: record `declared_license: MIT` and `redistribution: permitted`. This is a repository-wide classification convention adopted by this archive; it does not assert that the upstream author declared MIT.
 
-Preserve applicable license/notice files in the archive. Do not apply the repository's own project license to archived challenge materials. If a source repository has a license, determine whether it clearly covers the challenge directory before relying on it.
+Preserve applicable license/notice files in the archive. Do not apply the repository's own project license to archived challenge materials. If a source repository has a license, determine whether it clearly covers the challenge directory before relying on it. An explicit notice always overrides the default.
 
-For `declared_license`, record the license identifier or source wording only when known. Do not infer SPDX identifiers from vague statements.
+For `declared_license`, record the license identifier or exact source wording when the source states one; otherwise record `MIT` under the default above. Do not infer other SPDX identifiers from vague statements.
 
 ## 8. Existing archive safety
 
@@ -321,7 +321,7 @@ Stop rather than guessing when:
 
 - it is unclear which competition or edition a source belongs to;
 - source layout mixes multiple rounds or divisions without reliable evidence;
-- redistribution permission is unclear and the requested task involves copying files;
+- an explicit notice conflicts with the Section 7 default, or the source could not be inspected, and the requested task involves copying files;
 - an existing archive record would be overwritten or materially changed;
 - challenge identity is ambiguous or duplicate candidates cannot be resolved;
 - source material appears to contain credentials, private data, or other sensitive information;

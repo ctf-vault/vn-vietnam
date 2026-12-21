@@ -584,7 +584,36 @@
               "path": "competitions/hcmus-ctf/2020/rounds/qualification"
             },
             {
-              "challenges": [],
+              "challenges": [
+                {
+                  "category": "programming",
+                  "id": "hcmus-ctf-2020-warmup-programming-001",
+                  "name": "algo-lover",
+                  "path": "competitions/hcmus-ctf/2020/rounds/warmup/programming/001-algo-lover",
+                  "slug": "001-algo-lover"
+                },
+                {
+                  "category": "web",
+                  "id": "hcmus-ctf-2020-warmup-web-001",
+                  "name": "Baby-SQL",
+                  "path": "competitions/hcmus-ctf/2020/rounds/warmup/web/001-baby-sql",
+                  "slug": "001-baby-sql"
+                },
+                {
+                  "category": "web",
+                  "id": "hcmus-ctf-2020-warmup-web-002",
+                  "name": "Blind-SQL",
+                  "path": "competitions/hcmus-ctf/2020/rounds/warmup/web/002-blind-sql",
+                  "slug": "002-blind-sql"
+                },
+                {
+                  "category": "web",
+                  "id": "hcmus-ctf-2020-warmup-web-003",
+                  "name": "Funny Express",
+                  "path": "competitions/hcmus-ctf/2020/rounds/warmup/web/003-funny-express",
+                  "slug": "003-funny-express"
+                }
+              ],
               "division_id": null,
               "id": "warmup",
               "name": "Warm-up",
@@ -606,7 +635,15 @@
               "path": "competitions/hcmus-ctf/2021/rounds/final"
             },
             {
-              "challenges": [],
+              "challenges": [
+                {
+                  "category": "web",
+                  "id": "hcmus-ctf-2021-qualification-web-001",
+                  "name": "Language Exporter",
+                  "path": "competitions/hcmus-ctf/2021/rounds/qualification/web/001-language-exporter",
+                  "slug": "001-language-exporter"
+                }
+              ],
               "division_id": null,
               "id": "qualification",
               "name": "Qualification",
@@ -628,7 +665,22 @@
               "path": "competitions/hcmus-ctf/2022/rounds/final"
             },
             {
-              "challenges": [],
+              "challenges": [
+                {
+                  "category": "misc",
+                  "id": "hcmus-ctf-2022-qualification-misc-001",
+                  "name": "pow",
+                  "path": "competitions/hcmus-ctf/2022/rounds/qualification/misc/001-pow",
+                  "slug": "001-pow"
+                },
+                {
+                  "category": "web",
+                  "id": "hcmus-ctf-2022-qualification-web-001",
+                  "name": "AN sandbox escape",
+                  "path": "competitions/hcmus-ctf/2022/rounds/qualification/web/001-an-sandbox-escape",
+                  "slug": "001-an-sandbox-escape"
+                }
+              ],
               "division_id": null,
               "id": "qualification",
               "name": "Qualification",
@@ -830,7 +882,36 @@
           "path": "competitions/isitdtu-ctf/2018",
           "rounds": [
             {
-              "challenges": [],
+              "challenges": [
+                {
+                  "category": "rev",
+                  "id": "isitdtu-ctf-2018-final-rev-001",
+                  "name": "Game Snake",
+                  "path": "competitions/isitdtu-ctf/2018/rounds/final/rev/001-game-snake",
+                  "slug": "001-game-snake"
+                },
+                {
+                  "category": "web",
+                  "id": "isitdtu-ctf-2018-final-web-001",
+                  "name": "Honey Pot",
+                  "path": "competitions/isitdtu-ctf/2018/rounds/final/web/001-honey-pot",
+                  "slug": "001-honey-pot"
+                },
+                {
+                  "category": "web",
+                  "id": "isitdtu-ctf-2018-final-web-002",
+                  "name": "Image Reviewer",
+                  "path": "competitions/isitdtu-ctf/2018/rounds/final/web/002-image-reviewer",
+                  "slug": "002-image-reviewer"
+                },
+                {
+                  "category": "web",
+                  "id": "isitdtu-ctf-2018-final-web-003",
+                  "name": "Song Kiem",
+                  "path": "competitions/isitdtu-ctf/2018/rounds/final/web/003-song-kiem",
+                  "slug": "003-song-kiem"
+                }
+              ],
               "division_id": null,
               "id": "final",
               "name": "Final",
@@ -838,6 +919,13 @@
             },
             {
               "challenges": [
+                {
+                  "category": "pwn",
+                  "id": "isitdtu-ctf-2018-qualification-pwn-001",
+                  "name": "XoXoPwn",
+                  "path": "competitions/isitdtu-ctf/2018/rounds/qualification/pwn/001-xoxopwn",
+                  "slug": "001-xoxopwn"
+                },
                 {
                   "category": "uncategorized",
                   "id": "isitdtu-ctf-2018-qualification-uncategorized-001",
@@ -872,6 +960,27 @@
                   "name": "unexploitable",
                   "path": "competitions/isitdtu-ctf/2018/rounds/qualification/uncategorized/005-unexploitable",
                   "slug": "005-unexploitable"
+                },
+                {
+                  "category": "web",
+                  "id": "isitdtu-ctf-2018-qualification-web-001",
+                  "name": "IZ",
+                  "path": "competitions/isitdtu-ctf/2018/rounds/qualification/web/001-iz",
+                  "slug": "001-iz"
+                },
+                {
+                  "category": "web",
+                  "id": "isitdtu-ctf-2018-qualification-web-002",
+                  "name": "Friss",
+                  "path": "competitions/isitdtu-ctf/2018/rounds/qualification/web/002-friss",
+                  "slug": "002-friss"
+                },
+                {
+                  "category": "web",
+                  "id": "isitdtu-ctf-2018-qualification-web-003",
+                  "name": "NNService",
+                  "path": "competitions/isitdtu-ctf/2018/rounds/qualification/web/003-nnservice",
+                  "slug": "003-nnservice"
                 }
               ],
               "division_id": null,
@@ -888,7 +997,15 @@
           "path": "competitions/isitdtu-ctf/2019",
           "rounds": [
             {
-              "challenges": [],
+              "challenges": [
+                {
+                  "category": "misc",
+                  "id": "isitdtu-ctf-2019-final-misc-001",
+                  "name": "Toan Lop 6",
+                  "path": "competitions/isitdtu-ctf/2019/rounds/final/misc/001-toan-lop-6",
+                  "slug": "001-toan-lop-6"
+                }
+              ],
               "division_id": null,
               "id": "final",
               "name": "Final",
@@ -930,6 +1047,13 @@
                   "name": "tokenizer",
                   "path": "competitions/isitdtu-ctf/2019/rounds/qualification/uncategorized/005-tokenizer",
                   "slug": "005-tokenizer"
+                },
+                {
+                  "category": "web",
+                  "id": "isitdtu-ctf-2019-qualification-web-001",
+                  "name": "XSSGAME 1",
+                  "path": "competitions/isitdtu-ctf/2019/rounds/qualification/web/001-xssgame-1",
+                  "slug": "001-xssgame-1"
                 }
               ],
               "division_id": null,
@@ -953,7 +1077,15 @@
               "path": "competitions/isitdtu-ctf/2020/rounds/final"
             },
             {
-              "challenges": [],
+              "challenges": [
+                {
+                  "category": "web",
+                  "id": "isitdtu-ctf-2020-qualification-web-001",
+                  "name": "Unexploitable",
+                  "path": "competitions/isitdtu-ctf/2020/rounds/qualification/web/001-unexploitable",
+                  "slug": "001-unexploitable"
+                }
+              ],
               "division_id": null,
               "id": "qualification",
               "name": "Qualification",
@@ -1953,6 +2085,21 @@
             {
               "challenges": [
                 {
+                  "category": "web",
+                  "id": "meepwn-ctf-2018-final-web-001",
+                  "name": "New World",
+                  "path": "competitions/meepwn-ctf/2018/rounds/final/web/001-new-world",
+                  "slug": "001-new-world"
+                }
+              ],
+              "division_id": null,
+              "id": "final",
+              "name": "Final",
+              "path": "competitions/meepwn-ctf/2018/rounds/final"
+            },
+            {
+              "challenges": [
+                {
                   "category": "uncategorized",
                   "id": "meepwn-ctf-2018-qualification-uncategorized-001",
                   "name": "Coin",
@@ -1986,6 +2133,13 @@
                   "name": "babysandbox",
                   "path": "competitions/meepwn-ctf/2018/rounds/qualification/uncategorized/005-babysandbox",
                   "slug": "005-babysandbox"
+                },
+                {
+                  "category": "web",
+                  "id": "meepwn-ctf-2018-qualification-web-001",
+                  "name": "Grand line",
+                  "path": "competitions/meepwn-ctf/2018/rounds/qualification/web/001-grand-line",
+                  "slug": "001-grand-line"
                 }
               ],
               "division_id": null,
@@ -3392,6 +3546,141 @@
       "editions": [
         {
           "divisions": [],
+          "name": "VHC CTF 2023",
+          "path": "competitions/vhc-ctf/2023",
+          "rounds": [
+            {
+              "challenges": [
+                {
+                  "category": "crypto",
+                  "id": "vhc-ctf-2023-main-crypto-001",
+                  "name": "ETA",
+                  "path": "competitions/vhc-ctf/2023/rounds/main/crypto/001-eta",
+                  "slug": "001-eta"
+                },
+                {
+                  "category": "crypto",
+                  "id": "vhc-ctf-2023-main-crypto-002",
+                  "name": "AS(M)R",
+                  "path": "competitions/vhc-ctf/2023/rounds/main/crypto/002-as-m-r",
+                  "slug": "002-as-m-r"
+                },
+                {
+                  "category": "crypto",
+                  "id": "vhc-ctf-2023-main-crypto-003",
+                  "name": "Curve My Grade",
+                  "path": "competitions/vhc-ctf/2023/rounds/main/crypto/003-curve-my-grade",
+                  "slug": "003-curve-my-grade"
+                },
+                {
+                  "category": "forensics",
+                  "id": "vhc-ctf-2023-main-forensics-001",
+                  "name": "Hidden Treasure #2",
+                  "path": "competitions/vhc-ctf/2023/rounds/main/forensics/001-hidden-treasure-2",
+                  "slug": "001-hidden-treasure-2"
+                },
+                {
+                  "category": "forensics",
+                  "id": "vhc-ctf-2023-main-forensics-002",
+                  "name": "Small Stream",
+                  "path": "competitions/vhc-ctf/2023/rounds/main/forensics/002-small-stream",
+                  "slug": "002-small-stream"
+                },
+                {
+                  "category": "misc",
+                  "id": "vhc-ctf-2023-main-misc-001",
+                  "name": "La Bibliothèque De Babel",
+                  "path": "competitions/vhc-ctf/2023/rounds/main/misc/001-la-bibliotheque-de-babel",
+                  "slug": "001-la-bibliotheque-de-babel"
+                },
+                {
+                  "category": "programming",
+                  "id": "vhc-ctf-2023-main-programming-001",
+                  "name": "CHN",
+                  "path": "competitions/vhc-ctf/2023/rounds/main/programming/001-chn",
+                  "slug": "001-chn"
+                },
+                {
+                  "category": "programming",
+                  "id": "vhc-ctf-2023-main-programming-002",
+                  "name": "NewQueries",
+                  "path": "competitions/vhc-ctf/2023/rounds/main/programming/002-newqueries",
+                  "slug": "002-newqueries"
+                },
+                {
+                  "category": "pwn",
+                  "id": "vhc-ctf-2023-main-pwn-001",
+                  "name": "Cookie",
+                  "path": "competitions/vhc-ctf/2023/rounds/main/pwn/001-cookie",
+                  "slug": "001-cookie"
+                },
+                {
+                  "category": "pwn",
+                  "id": "vhc-ctf-2023-main-pwn-002",
+                  "name": "vulnSIS",
+                  "path": "competitions/vhc-ctf/2023/rounds/main/pwn/002-vulnsis",
+                  "slug": "002-vulnsis"
+                },
+                {
+                  "category": "pwn",
+                  "id": "vhc-ctf-2023-main-pwn-003",
+                  "name": "no exit()",
+                  "path": "competitions/vhc-ctf/2023/rounds/main/pwn/003-no-exit",
+                  "slug": "003-no-exit"
+                },
+                {
+                  "category": "rev",
+                  "id": "vhc-ctf-2023-main-rev-001",
+                  "name": "SuperShy",
+                  "path": "competitions/vhc-ctf/2023/rounds/main/rev/001-supershy",
+                  "slug": "001-supershy"
+                },
+                {
+                  "category": "rev",
+                  "id": "vhc-ctf-2023-main-rev-002",
+                  "name": "L33t L3th4l V0rt3x M0n5t3r",
+                  "path": "competitions/vhc-ctf/2023/rounds/main/rev/002-l33t-l3th4l-v0rt3x-m0n5t3r",
+                  "slug": "002-l33t-l3th4l-v0rt3x-m0n5t3r"
+                },
+                {
+                  "category": "web",
+                  "id": "vhc-ctf-2023-main-web-001",
+                  "name": "Flag Seller",
+                  "path": "competitions/vhc-ctf/2023/rounds/main/web/001-weliketoshop",
+                  "slug": "001-weliketoshop"
+                },
+                {
+                  "category": "web",
+                  "id": "vhc-ctf-2023-main-web-002",
+                  "name": "Evil Assignment on Canvas",
+                  "path": "competitions/vhc-ctf/2023/rounds/main/web/002-evil-assignment-on-canvas",
+                  "slug": "002-evil-assignment-on-canvas"
+                },
+                {
+                  "category": "web",
+                  "id": "vhc-ctf-2023-main-web-003",
+                  "name": "Freshgarden.vn",
+                  "path": "competitions/vhc-ctf/2023/rounds/main/web/003-garden-ramsay",
+                  "slug": "003-garden-ramsay"
+                }
+              ],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/vhc-ctf/2023/rounds/main"
+            }
+          ],
+          "year": 2023
+        }
+      ],
+      "id": "vhc-ctf",
+      "name": "VHC CTF",
+      "path": "competitions/vhc-ctf"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
           "name": "Viettel Mates 2018",
           "path": "competitions/viettel-mates-ctf/2018",
           "rounds": [
@@ -3596,7 +3885,22 @@
           "path": "competitions/wannagame-championship/2024",
           "rounds": [
             {
-              "challenges": [],
+              "challenges": [
+                {
+                  "category": "crypto",
+                  "id": "wannagame-championship-2024-main-crypto-001",
+                  "name": "ice-cream",
+                  "path": "competitions/wannagame-championship/2024/rounds/main/crypto/001-ice-cream",
+                  "slug": "001-ice-cream"
+                },
+                {
+                  "category": "crypto",
+                  "id": "wannagame-championship-2024-main-crypto-002",
+                  "name": "Random",
+                  "path": "competitions/wannagame-championship/2024/rounds/main/crypto/002-random",
+                  "slug": "002-random"
+                }
+              ],
               "division_id": null,
               "id": "main",
               "name": "Main",
@@ -3940,7 +4244,15 @@
           "path": "competitions/whitehat-grand-prix/2017",
           "rounds": [
             {
-              "challenges": [],
+              "challenges": [
+                {
+                  "category": "web",
+                  "id": "whitehat-grand-prix-2017-main-web-001",
+                  "name": "Web500",
+                  "path": "competitions/whitehat-grand-prix/2017/rounds/main/web/001-web500",
+                  "slug": "001-web500"
+                }
+              ],
               "division_id": null,
               "id": "main",
               "name": "WhiteHat Grand Prix 2017",

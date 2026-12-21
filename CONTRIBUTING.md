@@ -21,7 +21,7 @@ Thank you for helping preserve Vietnamese CTF history.
 
 ## Adding challenge materials
 
-1. Confirm that the source files may be redistributed into this repository. If permission is unclear, add source/provenance information to the archive registry and open an issue instead of copying the files.
+1. Apply the licensing policy in `docs/licensing-policy.md`. A source with no explicit license is treated as MIT and may be copied; an explicit prohibition blocks copying. If the source could not be inspected, add source/provenance information to the archive registry and open an issue instead of copying the files.
 2. Create the challenge directory under the appropriate round and category.
 3. Put the original files inside `original/`.
 4. Preserve the original internal directory structure and filenames.
@@ -35,7 +35,7 @@ Thank you for helping preserve Vietnamese CTF history.
 - Use ISO 8601 dates (`YYYY-MM-DD`) when the exact date is known.
 - Use `null` for unknown scalar values.
 - Preserve the source's original category in `original_category`. The challenge directory name is `slug`.
-- Do not infer authorship, difficulty, flags, or licensing. Record people in `authors`. If a curator assigns difficulty, set `difficulty.source` to `archive_curator`.
+- Do not infer authorship, difficulty, or flags; record people in `authors`. For licensing, apply the documented MIT default when no license is stated, and use an explicit license notice when one exists. If a curator assigns difficulty, set `difficulty.source` to `archive_curator`.
 - Set `verification` for record quality. Use `status` only for the lifecycle values defined on competitions and editions.
 - Keep metadata factual and traceable to references.
 

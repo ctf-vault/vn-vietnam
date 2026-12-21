@@ -35,8 +35,8 @@ verification:
   last_checked: null
 
 licensing:
-  declared_license: null
-  redistribution: unknown
+  declared_license: MIT
+  redistribution: permitted
 
 references:
   - title: Example repository

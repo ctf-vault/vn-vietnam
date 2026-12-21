@@ -151,9 +151,13 @@
       "additionalProperties": false,
       "required": ["declared_license", "redistribution"],
       "properties": {
-        "declared_license": { "type": ["string", "null"] },
+        "declared_license": {
+          "type": ["string", "null"],
+          "description": "Use the source's stated license when present; otherwise MIT by the archive licensing-policy default."
+        },
         "redistribution": {
-          "enum": ["permitted", "prohibited", "unknown"]
+          "enum": ["permitted", "prohibited", "unknown"],
+          "description": "Permitted for explicit licenses and for the MIT default; unknown only when the source could not be inspected."
         }
       }
     },

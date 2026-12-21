@@ -1,5 +1,405 @@
 # Registry of upstream repositories and archives.
 # Copy items from templates/archive.yaml into repositories.
-# A registry entry is not permission to redistribute its contents.
+# A source with no explicit license is treated as MIT under docs/licensing-policy.md;
+# explicit license notices override that default.
 schema_version: "1.0"
-repositories: []
+repositories:
+  - schema_version: "1.0"
+    id: dinhbaouit-my-ctf-challenge
+    name: "My CTF Challenge (Doffy / 0xd0ff9)"
+    source:
+      type: git
+      url: https://github.com/dinhbaouit/My-CTF-Challenge
+      owner: dinhbaouit
+      repository: My-CTF-Challenge
+      branch: master
+      commit: 4534193b848e8f4d20a7346a670ccc36000ee913
+      path: null
+    competition_id: null
+    edition_year: null
+    round_id: null
+    maintainer:
+      type: person
+      name: "Doffy (0xd0ff9)"
+      url: http://0xd0ff9.wordpress.com/
+    access:
+      visibility: public
+      access_date: "2026-12-19"
+    content_types:
+      - challenge_materials
+      - writeups
+    challenge_count: null
+    categories:
+      - web
+      - pwn
+    verification:
+      status: partially_verified
+      last_checked: "2026-12-19"
+    licensing:
+      declared_license: MIT
+      redistribution: permitted
+    references:
+      - title: My CTF Challenge README
+        url: https://github.com/dinhbaouit/My-CTF-Challenge
+        type: official_repository
+        accessed: "2026-12-19"
+    notes: >-
+      Challenge author repository covering ISITDTU CTF 2018/2019/2020
+      (qualification and final) and MeePwn CTF 2018 (qualification and final).
+      No license file or notice was found in the repository root or README;
+      MIT is applied under docs/licensing-policy.md.
+
+  - schema_version: "1.0"
+    id: l4wio-ctf-challenges-by-me
+    name: "CTF-challenges-by-me (l4wio)"
+    source:
+      type: git
+      url: https://github.com/l4wio/CTF-challenges-by-me
+      owner: l4wio
+      repository: CTF-challenges-by-me
+      branch: master
+      commit: 9513ec38a93b785b3ba765aff3d9b18023e83b1d
+      path: null
+    competition_id: null
+    edition_year: null
+    round_id: null
+    maintainer:
+      type: person
+      name: "Luật Nguyễn"
+      url: https://cyberjutsu.io/
+    access:
+      visibility: public
+      access_date: "2026-12-19"
+    content_types:
+      - challenge_materials
+      - writeups
+    challenge_count: null
+    categories:
+      - web
+      - pwn
+      - crypto
+    verification:
+      status: partially_verified
+      last_checked: "2026-12-19"
+    licensing:
+      declared_license: MIT
+      redistribution: permitted
+    references:
+      - title: CTF-challenges-by-me README
+        url: https://github.com/l4wio/CTF-challenges-by-me
+        type: official_repository
+        accessed: "2026-12-19"
+    notes: >-
+      Challenge author repository with SVATTT 2015/2016, MeePwn 2017/2018,
+      challs.manhluat.org and other self-authored events. It also contains
+      0CTF/TCTF challenges authored by the same person; those events are out
+      of scope for this archive. No license file or notice was found; MIT is
+      applied under docs/licensing-policy.md.
+
+  - schema_version: "1.0"
+    id: nhienit2010-my-ctf-challenge
+    name: "My CTF Challenge (Nhien.IT)"
+    source:
+      type: git
+      url: https://github.com/nhienit2010/My-CTF-Challenge
+      owner: nhienit2010
+      repository: My-CTF-Challenge
+      branch: main
+      commit: 803fe4e115b822f1fb111c84d71b998e8adebce6
+      path: null
+    competition_id: null
+    edition_year: null
+    round_id: null
+    maintainer:
+      type: person
+      name: "Nhien.IT"
+      url: https://nhienit.wordpress.com/
+    access:
+      visibility: public
+      access_date: "2026-12-19"
+    content_types:
+      - challenge_materials
+    challenge_count: null
+    categories:
+      - web
+      - crypto
+    verification:
+      status: partially_verified
+      last_checked: "2026-12-19"
+    licensing:
+      declared_license: MIT
+      redistribution: permitted
+    references:
+      - title: My CTF Challenge README
+        url: https://github.com/nhienit2010/My-CTF-Challenge
+        type: official_repository
+        accessed: "2026-12-19"
+    notes: >-
+      Challenge author repository covering KMA Meetup 2020, KCSC Birthday
+      2021, KCSC Recruit 2022, KCSC CTF 2022 and KMACTF 2022 (2nd and 3rd).
+      No license file or notice was found; MIT is applied under
+      docs/licensing-policy.md.
+
+  - schema_version: "1.0"
+    id: quangnh89-ctf-challenges-public
+    name: "CTF challenges by me (Quang Nguyen)"
+    source:
+      type: git
+      url: https://github.com/quangnh89/ctf-challenges-public
+      owner: quangnh89
+      repository: ctf-challenges-public
+      branch: master
+      commit: ed6512ed2ee16f83501765e4e142d29bc2e93aa5
+      path: null
+    competition_id: null
+    edition_year: null
+    round_id: null
+    maintainer:
+      type: person
+      name: "Quang Nguyễn"
+      url: https://develbranch.com
+    access:
+      visibility: public
+      access_date: "2026-12-19"
+    content_types:
+      - challenge_materials
+    challenge_count: null
+    categories:
+      - rev
+    verification:
+      status: partially_verified
+      last_checked: "2026-12-19"
+    licensing:
+      declared_license: GPL-3.0
+      redistribution: permitted
+    references:
+      - title: CTF challenges by me README
+        url: https://github.com/quangnh89/ctf-challenges-public
+        type: official_repository
+        accessed: "2026-12-19"
+    notes: >-
+      Challenge author repository with a 2017 reversing challenge directory.
+      An explicit GPL-3.0 license file exists at the repository root, so the
+      MIT default does not apply. The exact event is not stated in the README.
+
+  - schema_version: "1.0"
+    id: everping-whitehat-grand-prix-2017
+    name: "WhiteHat Grand Prix 2017 Web 500 challenge source"
+    source:
+      type: git
+      url: https://github.com/everping/whitehat-grand-prix-2017
+      owner: everping
+      repository: whitehat-grand-prix-2017
+      branch: master
+      commit: bc4b2490174373d4b0d3cf7b78c727988a1fee87
+      path: null
+    competition_id: whitehat-grand-prix
+    edition_year: 2017
+    round_id: null
+    maintainer:
+      type: person
+      name: ping
+      url: https://secaholic.com
+    access:
+      visibility: public
+      access_date: "2026-12-19"
+    content_types:
+      - challenge_materials
+      - infrastructure
+    challenge_count: null
+    categories:
+      - web
+    verification:
+      status: partially_verified
+      last_checked: "2026-12-19"
+    licensing:
+      declared_license: MIT
+      redistribution: permitted
+    references:
+      - title: WhiteHat Grand Prix 2017 challenge repository
+        url: https://github.com/everping/whitehat-grand-prix-2017
+        type: official_repository
+        accessed: "2026-12-19"
+    notes: >-
+      Source code and deployment scripts for the Web 500 challenge at
+      WhiteHat Grand Prix 2017. No license file or notice was found; MIT is
+      applied under docs/licensing-policy.md.
+
+  - schema_version: "1.0"
+    id: phvietan-my-public-ctf-challs
+    name: "My-Public-CTF-Challs (phvietan)"
+    source:
+      type: git
+      url: https://github.com/phvietan/My-Public-CTF-Challs
+      owner: phvietan
+      repository: My-Public-CTF-Challs
+      branch: master
+      commit: 79626b5ddf415dd8243fa4ef3eb957d3fa6811aa
+      path: null
+    competition_id: null
+    edition_year: null
+    round_id: null
+    maintainer:
+      type: person
+      name: phvietan
+      url: null
+    access:
+      visibility: public
+      access_date: "2026-12-19"
+    content_types:
+      - challenge_materials
+    challenge_count: null
+    categories:
+      - web
+    verification:
+      status: partially_verified
+      last_checked: "2026-12-19"
+    licensing:
+      declared_license: MIT
+      redistribution: permitted
+    references:
+      - title: My-Public-CTF-Challs README
+        url: https://github.com/phvietan/My-Public-CTF-Challs
+        type: official_repository
+        accessed: "2026-12-19"
+    notes: >-
+      Challenge author repository covering HCMUS-CTF 2020/2021/2022,
+      FPTU-CTF 2022 and LINE CTF 2023. The README states that linked challenge
+      deployments are currently unavailable. No license file or notice was
+      found; MIT is applied under docs/licensing-policy.md.
+
+  - schema_version: "1.0"
+    id: giapppp-my-ctf-challenges
+    name: "My CTF challenges (Giapppp)"
+    source:
+      type: git
+      url: https://github.com/Giapppp/my-ctf-challenges
+      owner: Giapppp
+      repository: my-ctf-challenges
+      branch: master
+      commit: 32e00bf83af87d84f745f866bd858988b98d0bf4
+      path: null
+    competition_id: wannagame-championship
+    edition_year: null
+    round_id: null
+    maintainer:
+      type: person
+      name: Giapppp
+      url: null
+    access:
+      visibility: public
+      access_date: "2026-12-19"
+    content_types:
+      - challenge_materials
+    challenge_count: null
+    categories:
+      - crypto
+    verification:
+      status: partially_verified
+      last_checked: "2026-12-19"
+    licensing:
+      declared_license: MIT
+      redistribution: permitted
+    references:
+      - title: My CTF challenges README
+        url: https://github.com/Giapppp/my-ctf-challenges
+        type: official_repository
+        accessed: "2026-12-19"
+    notes: >-
+      Challenge author repository with crypto challenges for Wannagame
+      Championship 2024 and 2025, plus idekCTF 2024/2025. The idekCTF events
+      are out of scope for this archive. No license file or notice was found;
+      MIT is applied under docs/licensing-policy.md.
+
+  - schema_version: "1.0"
+    id: vinuni-hacking-club-vhc-ctf-2023
+    name: "VHC CTF 2023 challenge codebase"
+    source:
+      type: git
+      url: https://github.com/V1nUn1H4ck1ngClub/VHC_CTF_2023
+      owner: V1nUn1H4ck1ngClub
+      repository: VHC_CTF_2023
+      branch: master
+      commit: a5a89cb4a8239edeec9a7182c0ce37e968e340fd
+      path: null
+    competition_id: vhc-ctf
+    edition_year: 2023
+    round_id: null
+    maintainer:
+      type: organization
+      name: VinUni Hacking Club
+      url: null
+    access:
+      visibility: public
+      access_date: "2026-12-19"
+    content_types:
+      - challenge_materials
+      - infrastructure
+    challenge_count: null
+    categories:
+      - crypto
+      - forensics
+      - misc
+      - programming
+      - pwn
+      - rev
+      - web
+    verification:
+      status: partially_verified
+      last_checked: "2026-12-19"
+    licensing:
+      declared_license: MIT
+      redistribution: permitted
+    references:
+      - title: VHC_CTF_2023 repository README
+        url: https://github.com/V1nUn1H4ck1ngClub/VHC_CTF_2023
+        type: official_repository
+        accessed: "2026-12-19"
+    notes: >-
+      Challenge codebase for VHC CTF 2023 by VinUni Hacking Club at
+      VinUniversity, Vietnam. No license file or notice was found; MIT is
+      applied under docs/licensing-policy.md. All 16 challenges were imported
+      into competitions/vhc-ctf/2023; one solver script was mirrored under
+      solvers/.
+
+  - schema_version: "1.0"
+    id: kcsc-club-ctfs
+    name: "KCSC CTF repository"
+    source:
+      type: git
+      url: https://github.com/kcsc-club/ctfs
+      owner: kcsc-club
+      repository: ctfs
+      branch: main
+      commit: 0dd742664cf5354ce4625997c9cb7b8c800092e9
+      path: null
+    competition_id: null
+    edition_year: null
+    round_id: null
+    maintainer:
+      type: organization
+      name: "KMA CYBER SECURITY CLUB - KCSC"
+      url: https://kcsc-club.github.io/
+    access:
+      visibility: public
+      access_date: "2026-12-19"
+    content_types:
+      - challenge_materials
+    challenge_count: null
+    categories: []
+    verification:
+      status: discovered
+      last_checked: "2026-12-19"
+    licensing:
+      declared_license: MIT
+      redistribution: permitted
+    references:
+      - title: KCSC CTF repository
+        url: https://github.com/kcsc-club/ctfs
+        type: official_repository
+        accessed: "2026-12-19"
+    notes: >-
+      Organizer repository with 2021/kmactf-02, 2022/PragyanCTF and
+      2022/UMDCTF directories. No license file or notice was found; MIT is
+      applied under docs/licensing-policy.md. Scope of each event still needs
+      review before challenge import.

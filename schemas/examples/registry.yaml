@@ -29,7 +29,7 @@ repositories:
       status: unknown
       last_checked: null
     licensing:
-      declared_license: null
-      redistribution: unknown
+      declared_license: MIT
+      redistribution: permitted
     references: []
     notes: null

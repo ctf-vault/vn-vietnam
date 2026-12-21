@@ -33,4 +33,4 @@ Category is a directory-level grouping within each round. The source's exact cat
 
 ## External sources
 
-`archives/repositories.yaml` records upstream repositories and archives. It is a source registry, not proof that the contents may be redistributed. Individual challenge records should retain their own provenance.
+`archives/repositories.yaml` records upstream repositories and archives. It is a source registry; under the licensing policy, an entry with no explicit license is classified as MIT and marked redistributable. Individual challenge records should retain their own provenance and licensing fields.

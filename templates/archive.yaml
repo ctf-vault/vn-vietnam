@@ -1,5 +1,6 @@
 # Copy this object into archives/repositories.yaml under repositories.
-# A registry entry is not permission to redistribute its contents.
+# A source with no explicit license is treated as MIT under docs/licensing-policy.md;
+# explicit license notices override that default.
 schema_version: "1.0"
 
 id: example-source-repository
@@ -42,8 +43,9 @@ verification:
   last_checked: null
 
 licensing:
-  declared_license: null
-  redistribution: unknown
+  # No explicit license -> MIT by archive policy (docs/licensing-policy.md).
+  declared_license: MIT
+  redistribution: permitted
 
 references: []
 notes: null

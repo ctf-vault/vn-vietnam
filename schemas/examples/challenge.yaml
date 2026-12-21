@@ -41,9 +41,9 @@ preservation:
   checksums: []
 
 licensing:
-  declared_license: null
+  declared_license: MIT
   copyright_holder: null
-  redistribution: unknown
+  redistribution: permitted
   attribution_required: null
   attribution: null
   permission_reference: null
