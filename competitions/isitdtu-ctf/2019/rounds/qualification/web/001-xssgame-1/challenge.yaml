@@ -1,0 +1,71 @@
+schema_version: "1.0"
+
+id: "isitdtu-ctf-2019-qualification-web-001"
+name: "XSSGAME 1"
+slug: "001-xssgame-1"
+original_name: "XSSGAME 1"
+
+competition_id: "isitdtu-ctf"
+edition_year: 2019
+division_id: null
+round_id: "qualification"
+
+category: "web"
+original_category: null
+
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+
+authors:
+  - name: "Doffy (0xd0ff9)"
+    team: null
+organization: null
+
+provenance:
+  archive_id: "dinhbaouit-my-ctf-challenge"
+  source_type: git
+  repository: "https://github.com/dinhbaouit/My-CTF-Challenge"
+  commit: "4534193b848e8f4d20a7346a670ccc36000ee913"
+  original_path: "2019/ISITDTU-CTF-Quals/XSS-Game-1"
+
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+
+environment:
+  type: null
+  services: []
+  requirements: []
+
+references:
+  - title: "My CTF Challenge README"
+    url: "https://github.com/dinhbaouit/My-CTF-Challenge"
+    type: "official_repository"
+    accessed: "2026-12-20"
+  - title: "XSSGAME 1 intended writeup"
+    url: "https://0xd0ff9.wordpress.com/2019/07/01/isitdtu-ctf-2019-xssgame-1/"
+    type: "writeup"
+    accessed: "2026-12-20"
+  - title: "XSSGAME 1 unintended writeup"
+    url: "https://graneed.hatenablog.com/entry/2019/06/30/224928"
+    type: "writeup"
+    accessed: "2026-12-20"
+
+verification: unverified
+notes: "Imported from the challenge author repository; challenge name and writeup references come from its README."
